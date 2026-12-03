@@ -1,0 +1,11 @@
+{
+  "name": "castle-town-maker",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node serve.cjs",
+    "capture": "node capture/record.cjs"
+  },
+  "devDependencies": { "playwright": "1.62.1" }
+}

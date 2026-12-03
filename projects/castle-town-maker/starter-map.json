@@ -1,0 +1,31 @@
+{
+  "name": "Castle Town",
+  "start": {
+    "x": 6,
+    "y": 6
+  },
+  "events": [
+    {
+      "id": "event-8-4",
+      "number": 1,
+      "name": "EV001",
+      "character": "susie",
+      "facing": "down",
+      "x": 9,
+      "y": 6,
+      "trigger": "action",
+      "commands": [
+        {
+          "type": "showText",
+          "text": "Hey, Kris."
+        }
+      ],
+      "dialogue": "Hey, Kris."
+    }
+  ],
+  "layers": [
+    [],
+    [],
+    []
+  ]
+}

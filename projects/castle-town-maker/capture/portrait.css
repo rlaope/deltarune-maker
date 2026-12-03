@@ -1,0 +1,41 @@
+@media (max-width: 600px) {
+  :root { --desktop-block-gap: 8px; }
+  .workbench-bar { flex-basis: 58px; flex-wrap: wrap; align-content: center; padding-inline: 5px; }
+  .app-title { padding-right: 6px; font-size: 12px; }
+  .menubar .menu summary { padding-inline: 6px; font-size: 11px; }
+  .toolbar { flex: 1 0 100%; margin-left: 0; padding-left: 0; border-left: 0; }
+  #playtest-button kbd { display: none; }
+  .workspace {
+    grid-template-columns: minmax(0,.79fr) minmax(0,1.21fr);
+    grid-template-rows: auto auto minmax(55px,1fr);
+    overflow-y: auto;
+  }
+  .sidebar, .workbench-inspector { display: contents; }
+  .project-pane { grid-row: 1; grid-column: 1; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .terrain-pane { grid-row: 1; grid-column: 2; }
+  .terrain-palette { grid-template-columns: repeat(8, minmax(0,1fr)); }
+  .terrain-cell { padding: 1px; }
+  .map-pane { grid-row: 2; grid-column: 1 / -1; grid-template-rows: 25px auto; border-bottom: 1px solid var(--line); }
+  .map-inset { container-type: normal; }
+  #map-canvas { width: 100%; max-height: none; }
+  .events-pane { grid-row: 3; grid-column: 1 / -1; }
+  .event-form { grid-template-columns: minmax(114px,.79fr) minmax(0,1.21fr); gap: 6px; padding: 7px; }
+  #event-graphic-preview { flex-wrap: wrap; gap: 2px; }
+  .command-tools { flex-wrap: wrap; }
+  #command-hint { flex: 1 1 100%; }
+  #message-input { font-size: 16px; }
+  .statusbar { grid-template-columns: minmax(0,1fr) max-content max-content; }
+}
+@media (max-width: 410px) {
+  .workbench-bar { flex-basis: 80px; }
+  .toolbar { flex-wrap: wrap; height: auto; row-gap: 0; }
+  .toolbar .tool-divider { display: none; }
+  .toolbar-space { order: 1; flex: 1 0 100%; height: 0; }
+  .toolbar #save-button, .toolbar #undo-button, .toolbar #redo-button, .toolbar #playtest-button { order: 2; }
+  #playtest-button { margin-left: auto; }
+}
+@media (max-width: 375px) {
+  .toolbar .tool { padding-inline: 4px; gap: 3px; }
+  .menubar .menu summary { padding-inline: 4px; }
+  .app-title { gap: 4px; padding-right: 3px; }
+}

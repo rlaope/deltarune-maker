@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <link rel="preload" as="image" href="assets/desktop-lake.jpg">
+  <title>DELTARUNE Maker</title>
+  <link rel="stylesheet" href="editor.css">
+  <link rel="stylesheet" href="xp-workbench.css">
+  <link rel="stylesheet" href="xp-event.css">
+  <link rel="stylesheet" href="capture/portrait.css" media="(max-width: 600px)">
+  <script defer src="battle-intro.js"></script>
+  <script defer src="game.js"></script>
+  <script defer src="xp-workbench.js"></script>
+  <script defer src="editor.js"></script>
+</head>
+<body>
+  <main id="desktop" aria-label="DELTARUNE Maker desktop">
+    <header class="workbench-bar">
+      <div class="app-title"><span class="app-icon" aria-hidden="true"></span><span>DELTARUNE Maker</span></div>
+
+    <nav class="menubar" aria-label="Menu bar">
+      <details class="menu"><summary><u>F</u>ile</summary>
+        <div class="menu-panel">
+          <button type="button" data-action="save">Save Project <kbd>Ctrl+S</kbd></button>
+          <button type="button" data-action="export">Export Map…</button>
+        </div>
+      </details>
+      <details class="menu"><summary><u>E</u>dit</summary>
+        <div class="menu-panel">
+          <button type="button" data-action="undo">Undo <kbd>Ctrl+Z</kbd></button>
+          <button type="button" data-action="redo">Redo <kbd>Ctrl+Y</kbd></button>
+          <button type="button" data-action="delete">Delete Selected <kbd>Del</kbd></button>
+        </div>
+      </details>
+      <details class="menu"><summary><u>V</u>iew</summary>
+        <div class="menu-panel">
+          <button type="button" data-action="grid" id="menu-grid">Show Floor Guides</button>
+          <button type="button" data-action="mode-events">Edit Events <kbd>F8</kbd></button>
+          <button id="tool-view" type="button" data-action="mode-view" aria-pressed="false">Preview Map</button>
+        </div>
+      </details>
+      <details class="menu"><summary><u>G</u>ame</summary>
+        <div class="menu-panel">
+          <button type="button" data-action="play">Playtest <kbd>F12</kbd></button>
+        </div>
+      </details>
+      <details class="menu"><summary><u>H</u>elp</summary>
+        <div class="menu-panel">
+          <button type="button" data-action="help">Keyboard Controls</button>
+        </div>
+      </details>
+    </nav>
+
+    <div class="toolbar" aria-label="Editor toolbar">
+      <button class="tool bevel" id="save-button" type="button" data-action="save"><i class="icon icon-save" aria-hidden="true"></i>Save</button>
+      <button class="tool bevel icon-only" id="undo-button" type="button" data-action="undo" aria-label="Undo" title="Undo"><i class="icon icon-undo" aria-hidden="true"></i></button>
+      <button class="tool bevel icon-only" id="redo-button" type="button" data-action="redo" aria-label="Redo" title="Redo"><i class="icon icon-redo" aria-hidden="true"></i></button>
+      <span class="tool-divider" aria-hidden="true"></span>
+      <div class="layer-tools" role="group" aria-label="Map layers">
+        <button class="tool bevel layer-tool" id="tool-layer-1" type="button" data-layer="1" aria-label="Ground layer 1 (F5)" aria-pressed="true" title="Ground layer (F5)" disabled><i class="icon layer-glyph" aria-hidden="true"></i>1</button>
+        <button class="tool bevel layer-tool" id="tool-layer-2" type="button" data-layer="2" aria-label="Details layer 2 (F6)" aria-pressed="false" title="Details layer (F6)" disabled><i class="icon layer-glyph" aria-hidden="true"></i>2</button>
+        <button class="tool bevel layer-tool" id="tool-layer-3" type="button" data-layer="3" aria-label="Upper layer 3 (F7)" aria-pressed="false" title="Upper layer (F7)" disabled><i class="icon layer-glyph" aria-hidden="true"></i>3</button>
+        <button class="tool bevel" id="tool-events" type="button" data-action="mode-events" aria-pressed="false" title="Event layer (F8)"><i class="icon icon-event" aria-hidden="true"></i>Events</button>
+      </div>
+      <button class="tool bevel" id="tool-grid" type="button" data-action="grid" aria-pressed="false" title="Toggle floor guides"><i class="icon icon-grid" aria-hidden="true"></i>Grid</button>
+      <span class="toolbar-space"></span>
+      <button class="tool bevel play-tool" id="playtest-button" type="button" data-action="play" disabled><i class="icon icon-play" aria-hidden="true"></i>Playtest <kbd>F12</kbd></button>
+    </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar" aria-label="Project explorer">
+        <section class="pane terrain-pane" aria-labelledby="terrain-heading">
+          <h2 id="terrain-heading">Tileset</h2>
+          <div id="terrain-palette" class="terrain-palette" role="group" aria-label="Castle Town terrain tiles"></div>
+          <p id="terrain-selection" class="terrain-selection">Stone</p>
+        </section>
+        <section class="pane project-pane">
+          <h2>Maps</h2>
+          <div class="project-tree">
+            <div class="tree-root"><span class="tree-diamond" aria-hidden="true"></span>Castle Town</div>
+            <button class="map-item" id="map-tree" type="button" aria-current="page"><i class="icon icon-map" aria-hidden="true"></i>Test Plaza</button>
+          </div>
+        </section>
+      </aside>
+
+      <section class="pane map-pane" aria-labelledby="map-heading">
+        <header>
+          <h2 id="map-heading"><i class="icon icon-map" aria-hidden="true"></i>Test Plaza</h2>
+          <span id="map-mode-label">Layer 1 · Ground</span>
+        </header>
+        <div class="map-inset">
+          <canvas id="map-canvas" width="288" height="216" tabindex="0" aria-label="Test Plaza map. Arrow keys select a tile. Enter paints or opens an event."></canvas>
+          <span id="map-loading" role="status">Loading Castle Town…</span>
+        </div>
+      </section>
+      <aside class="workbench-inspector" aria-label="Map events">
+        <span hidden><output data-layer-count="1"></output><output data-layer-count="2"></output><output data-layer-count="3"></output></span>
+        <section class="pane events-pane">
+          <div id="character-palette" hidden>
+            <h2>Characters</h2>
+            <div class="palette-sprites" role="group" aria-label="Place a character event">
+              <button type="button" class="palette-sprite" data-sprite="ralsei" aria-pressed="false" title="Drag Ralsei onto the map">
+                <canvas width="38" height="44" aria-hidden="true"></canvas><span>Ralsei</span>
+              </button>
+              <button type="button" class="palette-sprite" data-sprite="susie" aria-pressed="false" title="Drag Susie onto the map">
+                <canvas width="38" height="44" aria-hidden="true"></canvas><span>Susie</span>
+              </button>
+            </div>
+          </div>
+          <h2>Map Events <span id="event-count">0</span></h2>
+          <ul id="event-tree" aria-label="Map events"></ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="statusbar">
+      <span id="status" role="status">Layer 1 · Select a terrain tile to paint.</span>
+      <span id="coordinates">Tile —</span>
+      <span id="save-status">Local project</span>
+    </footer>
+
+    <dialog id="event-dialog" class="tool-window" aria-labelledby="event-dialog-title">
+      <header class="dialog-title">
+        <strong id="event-dialog-title">Edit Event</strong>
+        <button type="button" class="dialog-close" data-close="event-dialog" aria-label="Close Edit Event">×</button>
+      </header>
+      <div class="event-page-heading"><span>Page 1</span></div>
+      <div class="event-form">
+        <div class="event-fields">
+          <label class="stacked" for="event-name">Name
+            <input id="event-name" type="text" maxlength="24">
+          </label>
+          <fieldset class="graphic-group">
+            <legend>Graphic</legend>
+            <button id="event-graphic-preview" type="button" class="graphic-inset" aria-label="Choose Event Graphic">
+              <canvas id="event-preview" width="46" height="52" aria-hidden="true"></canvas>
+              <span id="event-graphic-description">Choose…</span>
+            </button>
+          </fieldset>
+          <div class="stacked" id="trigger-label">Trigger
+            <span id="event-trigger" class="readout" aria-label="Trigger: Action Button">Action Button</span>
+          </div>
+          <p id="event-location" class="event-location"></p>
+        </div>
+        <fieldset class="command-group">
+          <legend>List of Event Commands</legend>
+          <div id="command-list" aria-label="Event commands">
+            <div id="command-rows"></div>
+            <button type="button" id="command-insert" class="command-end command-row" aria-label="Insert Event Command" aria-describedby="command-hint">@&gt;</button>
+          </div>
+          <div class="command-tools">
+            <span id="command-hint">Double-click a blank row to insert a command.</span>
+            <button type="button" class="bevel" id="edit-message-button">Insert…</button>
+            <button type="button" class="bevel" id="command-battle-susie" disabled>Battle: Susie</button>
+            <button type="button" class="bevel" id="remove-command-button" disabled>Remove</button>
+          </div>
+        </fieldset>
+      </div>
+      <p id="event-problem" class="event-problem" role="status"></p>
+      <footer class="dialog-buttons">
+        <button id="event-delete" type="button" class="bevel">Delete Event</button>
+        <span></span>
+        <button id="event-ok" type="button" class="bevel primary">OK</button>
+        <button type="button" class="bevel" data-close="event-dialog">Cancel</button>
+      </footer>
+    </dialog>
+
+    <dialog id="graphic-dialog" class="tool-window" aria-labelledby="graphic-dialog-title">
+      <header class="dialog-title">
+        <strong id="graphic-dialog-title">Character Graphic</strong>
+        <button type="button" class="dialog-close" data-close="graphic-dialog" aria-label="Close Character Graphic">×</button>
+      </header>
+      <div class="graphic-picker">
+        <button type="button" data-graphic="ralsei" class="graphic-choice" aria-pressed="false">
+          <span>Ralsei</span><canvas width="128" height="47" aria-label="Ralsei's four original directional cels"></canvas>
+        </button>
+        <button type="button" data-graphic="susie" class="graphic-choice" aria-pressed="false">
+          <span>Susie</span><canvas width="128" height="47" aria-label="Susie's four original directional cels"></canvas>
+        </button>
+        <label class="graphic-direction" for="graphic-facing">Facing
+          <select id="graphic-facing">
+            <option value="down">Down</option><option value="left">Left</option>
+            <option value="right">Right</option><option value="up">Up</option>
+          </select>
+        </label>
+      </div>
+      <footer class="dialog-buttons">
+        <span></span>
+        <button type="button" id="graphic-ok" class="bevel primary" disabled>OK</button>
+        <button type="button" class="bevel" data-close="graphic-dialog">Cancel</button>
+      </footer>
+    </dialog>
+
+    <dialog id="insert-command-dialog" class="tool-window" aria-labelledby="insert-command-title">
+      <header class="dialog-title">
+        <strong id="insert-command-title">Event Commands</strong>
+        <button type="button" class="dialog-close" data-close="insert-command-dialog" aria-label="Close Event Commands">×</button>
+      </header>
+      <fieldset class="command-picker">
+        <legend>Message</legend>
+        <button type="button" id="insert-show-text" class="command-choice bevel">Show Text…</button>
+      </fieldset>
+      <footer class="dialog-buttons">
+        <span></span>
+        <button type="button" class="bevel" data-close="insert-command-dialog">Cancel</button>
+      </footer>
+    </dialog>
+
+    <dialog id="message-dialog" class="tool-window" aria-labelledby="message-dialog-title">
+      <header class="dialog-title">
+        <strong id="message-dialog-title">Show Text</strong>
+        <button type="button" class="dialog-close" data-close="message-dialog" aria-label="Close Show Text">×</button>
+      </header>
+      <div class="message-form">
+        <label class="stacked" for="message-input">Message
+          <textarea id="message-input" maxlength="320" spellcheck="false" rows="4" placeholder="Type what this character will say…"></textarea>
+        </label>
+        <div class="message-meta"><span>Displays when the player talks to this character.</span><output id="message-count" for="message-input">0 / 320</output></div>
+      </div>
+      <footer class="dialog-buttons">
+        <span></span>
+        <button id="message-ok" type="button" class="bevel primary">OK</button>
+        <button type="button" class="bevel" data-close="message-dialog">Cancel</button>
+      </footer>
+    </dialog>
+
+    <dialog id="playtest-window" class="tool-window" aria-labelledby="playtest-title">
+      <header class="dialog-title">
+        <strong id="playtest-title"><i class="icon icon-play" aria-hidden="true"></i> Castle Town – Playtest</strong>
+        <button type="button" class="dialog-close" data-close="playtest-window" aria-label="Close Playtest">×</button>
+      </header>
+      <div class="playtest-inset">
+        <canvas id="playtest-canvas" width="384" height="216" tabindex="0" aria-label="Playable Castle Town map"></canvas>
+      </div>
+      <footer class="playtest-controls">
+        <div class="playtest-keys" aria-label="Playtest keys">
+          <span class="playtest-key"><kbd data-play-key="up">↑</kbd><kbd data-play-key="down">↓</kbd><kbd data-play-key="left">←</kbd><kbd data-play-key="right">→</kbd><span class="playtest-key-label">Move</span></span>
+          <span class="playtest-key"><kbd data-play-key="action">Z</kbd><span class="playtest-key-label">Talk</span></span>
+        </div>
+        <button id="exit-playtest" type="button" class="bevel">Exit Playtest</button>
+      </footer>
+    </dialog>
+
+    <dialog id="help-dialog" class="tool-window" aria-labelledby="help-title">
+      <header class="dialog-title"><strong id="help-title">Keyboard Controls</strong>
+        <button type="button" class="dialog-close" data-close="help-dialog" aria-label="Close Help">×</button>
+      </header>
+      <dl>
+        <dt>Layers</dt><dd>F5, F6 and F7 switch tile layers. F8 opens Events.</dd>
+        <dt>Events</dt><dd>Double-click a tile to open its event. Enter opens the selected tile.</dd>
+        <dt>Editing</dt><dd>Ctrl+S saves. Ctrl+Z and Ctrl+Y undo and redo.</dd>
+        <dt>Playtest</dt><dd>F12 starts Playtest. Arrow keys move. Z or Enter talks. Esc returns.</dd>
+      </dl>
+      <footer class="dialog-buttons"><span></span><button type="button" class="bevel primary" data-close="help-dialog">Close</button></footer>
+    </dialog>
+  </main>
+</body>
+</html>

@@ -1,0 +1,73 @@
+{
+  "name": "Castle Town",
+  "start": {
+    "x": 6,
+    "y": 6
+  },
+  "events": [
+    {
+      "id": "event-8-4",
+      "number": 1,
+      "name": "EV001",
+      "character": "susie",
+      "facing": "down",
+      "x": 8,
+      "y": 4,
+      "trigger": "action",
+      "commands": [
+        {
+          "type": "showText",
+          "text": "Kris. I have legs, you know."
+        },
+        {
+          "type": "battle",
+          "enemy": "susie"
+        }
+      ],
+      "dialogue": "Kris. I have legs, you know."
+    },
+    {
+      "id": "event-4-4",
+      "number": 2,
+      "name": "EV002",
+      "character": "ralsei",
+      "facing": "down",
+      "x": 4,
+      "y": 4,
+      "trigger": "action",
+      "commands": [
+        {
+          "type": "showText",
+          "text": "Oh! I like this spot, Kris."
+        }
+      ],
+      "dialogue": "Oh! I like this spot, Kris."
+    }
+  ],
+  "layers": [
+    [
+      {
+        "x": 1,
+        "y": 7,
+        "tile": "grass-trim"
+      },
+      {
+        "x": 2,
+        "y": 7,
+        "tile": "grass-trim"
+      },
+      {
+        "x": 3,
+        "y": 7,
+        "tile": "grass-trim"
+      },
+      {
+        "x": 4,
+        "y": 7,
+        "tile": "grass-trim"
+      }
+    ],
+    [],
+    []
+  ]
+}

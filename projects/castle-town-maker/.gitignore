@@ -1,0 +1,6 @@
+/assets/
+/out/
+/node_modules/
+/.venv/
+/.browsers/
+__pycache__/

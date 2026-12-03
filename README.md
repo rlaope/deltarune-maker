@@ -24,11 +24,21 @@ Download the four MP4s to one folder, then run `python3 scripts/verify_showcase.
 
 Open the repository root in Claude Code, Codex, or Hermes Agent. [AGENTS.md](AGENTS.md) holds the shared studio rules, and [CLAUDE.md](CLAUDE.md) imports them for Claude Code. For another tool, give it the shared instructions and the [production workflow](docs/workflow.md).
 
+| Studio project | What you can reuse |
+| --- | --- |
+| [Castle Town Maker](projects/castle-town-maker/) | Place Ralsei and Susie on the tile grid, edit dialogue, play as Kris, and trigger Susie's battle. Includes the recorded input sequence and export tools. |
+| [Gerson's rescue](projects/gerson-rescue/) | Stage the post-strike reveal, frame Gerson's laugh, and track Frisk's original face cels onto a supplied moving shot. |
+| [Ralsei's scarf](projects/ralsei-scarf/) | Render the 83-second film, edit its character and sound cues, or reuse the 27-second blooper timeline. |
+
+The [asset library](asset-library/) lists the local packs and shows how to restore the verified sprite frames, fonts, dialogue sounds and music into a fresh checkout.
+
 [Deltarune Party](projects/deltarune-party/README.md) includes the shared Mario Party DS Shorts renderer and the Boo Tag, Soap Surfers, and [Fast Food Frenzy](projects/deltarune-party/episodes/fast-food-frenzy/README.md) production episodes.
 
 [Kris & Susie: Queen’s Inside Story](projects/queens-inside-story/README.md) is a playable Nintendo DS-style boss encounter with editable scene data and a Shorts renderer.
 
 [What If Ralsei Kept Multiplying?](projects/ralsei-multiplication/README.md) contains the 118-second fan film's story clock, physical crowd simulation, native-voice mixer, and portrait/landscape renderer. Prepared original game assets stay in a private workspace; the project records the approved exports and commands for reproducing the film.
+
+[Scene production case studies](docs/scene-production-case-studies.md) records the Gerson rescue, Ralsei scarf and blooper edits, and Castle Town Maker: native assets, readable causes and reactions, camera cuts, separate music cues, real editor interactions, and measured V12 verification.
 
 For new crossovers, use original game assets from each franchise and credit their sources in the example page.
 
