@@ -2,6 +2,12 @@
 
 Lessons from finished crossovers, each learned from a rejected cut. They apply to every project in the studio. The workflow says what to do; this page records what went wrong when it was skipped.
 
+## Queen's Chapter 2 speaking voice
+
+The speaker table sets `snd_txtq`, but `scr_textsound` actually restarts `snd_txtq_2` with randomized pitch from 0.90 up to 1.05. Use the original 6,866-sample, 44.1 kHz mono WAV. The native writer allows another blip after two 30 Hz ticks and skips spaces and control punctuation. Play the final blip to its natural end. The studio previously imported the 41 ms selector sample from an older video and passed a basic filename check. [Original runtime](https://github.com/TeamBlossomDevs/DeltaruneDecomp_beta/blob/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/scripts/scr_textsound/scr_textsound.gml#L52-L59)
+
+Call `verify(sample, text, reveal_ticks, blips)` from [the shared validator](../scripts/verify_queen_voice.py) before the final mix. Alternatively, pass the WAV and a JSON array of actual rendered Queen lines to the script. Each line contains `text`, `reveal_ticks` and `blips`; each blip gives its line-relative start in seconds (`at`), pitch ratio (`rate`), and time until cutoff (`max`, zero for the natural ending). Check the exact MP4 at the first Queen line as well.
+
 ## Match the original before inventing anything
 
 - Measure the source before drawing. Cut dense frame sheets (0.05-0.12 s apart) around each event and read the exact frame of every throw, release, catch and contact. Sheets at 0.5 s alias with the beat and give unusable times.
