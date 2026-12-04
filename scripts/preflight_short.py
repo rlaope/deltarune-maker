@@ -19,6 +19,7 @@ story.py may define, besides CUES / EVENTS / MUSIC / T / DURATION:
 import json
 import re
 import sys
+from verify_queen_voice import verify as verify_queen_voice
 from pathlib import Path
 
 RATE_MAX = 22.0          # glyphs/s; 30 was "too fast"
@@ -71,6 +72,20 @@ def main():
     cues = list(getattr(s, "CUES", []))
     T = dict(getattr(s, "T", {}))
     fails, warns, oks = [], [], []
+
+    queen_lines = [c["text"] for c in cues if str(c.get("speaker", c.get("who", ""))).lower() == "queen"]
+    if queen_lines:
+        try:
+            schedule = json.loads((ws / "qa/queen-schedule.json").read_text())
+            if [row["text"] for row in schedule] != queen_lines:
+                raise ValueError("Queen voice schedule does not cover the actual dialogue in order")
+            for row in schedule:
+                sample = ws / row.get("sample", "assets/audio/snd_txtq_2.wav")
+                verify_queen_voice(sample, row["text"], row["reveal_ticks"], row["blips"])
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            fails.append("Queen runtime voice: " + str(error))
+        else:
+            oks.append(f"Queen native sample and cue schedule: {len(queen_lines)} line(s)")
 
     # 1. the requested lines, verbatim and in order
     spec = getattr(s, "SPEC", None)
