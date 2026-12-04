@@ -44,6 +44,21 @@ Lessons from finished crossovers, each learned from a rejected cut. They apply t
 - Review fast exchanges on a strip of 12-18 consecutive encoded frames, and ask where the projectile is and what covers whom in each frame. Single stills hid blobs, teleports and strobing.
 - Cut encoded frames of every scene touched in a revision, not only the ones in the feedback. A scene that passed as a still can freeze or skip its key frame in the encode. Fix a failed beat and render again before delivering.
 
+## Field combat case study
+
+*What If DELTARUNE Had Real-Time Combat?* turned Chapter 1 encounters into a solo action game. These were the checks that changed the cut.
+
+| Feedback | Revision | How to check the next cut |
+| --- | --- | --- |
+| Character changes looked automatic. | X opens the portrait strip and pauses enemies and projectiles. Left or right highlights a candidate. Confirm hands control to that character in place. Each of the five recorded choices took 0.8 seconds. | Move the cursor and cancel while a projectile is airborne. The original character should resume from the same position. Confirm with the attack button and check that the incoming character does not also cast. |
+| Susie's Rude Buster looked small even with the right sprite. | Anchor Susie's feet for the 28-tick casting pose. Release the crescent at tick 10, carry its afterimages through flight, and trigger the impact sound and ring on contact. | Follow a single projectile from the casting pose to its target. Verify release and impact against separate events, then check the size of the crescent beside Susie in the encoded frame. |
+| Jevil appeared before the player had entered his cell. | Keep the Chapter 1 staircase and east-facing bars. This cut compresses the key quest into one complete Door Key pickup. Using it plays the sparkle. The door and locker sounds play together 80 ticks later, followed by 60 ticks of settling. Walking through the opening starts the fight. | Approach without the key, approach with it but skip the interaction, then unlock and stand still. All three runs should leave Jevil offscreen. The winning run crosses the threshold at 42.73 seconds. |
+| The field needed more game information. | Put each character's live HP below their portrait using the Chapter 1 HP label, slash and number sprites. Show the held key beside the party using the pickup's silhouette in white for contrast. | Check the frame before and after pickup and consumption. Watch the benched character during a heal. Susie fell from 6/6 to 4/6 and returned to 6/6 while Ralsei was active. |
+
+The browser replay reproduced all 316 events across 1,878 ticks at 30 Hz. Sampling movement between ticks produced 3,756 frames in each 60 fps export. Of 1,259 ticks with directional input, 1,209 contained two distinct pictures. Decode both editions at damage, pickup and key use to confirm that the final HUD agrees with the playable state.
+
+Chapter 1 implementation references used for the port include [Susie's casting animation](https://github.com/TeamBlossomDevs/DeltaruneDecomp/blob/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963/objects/obj_rudebuster_anim/Step_0.gml) and [the cell door event](https://github.com/TeamBlossomDevs/DeltaruneDecomp/blob/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963/objects/obj_event_room/Step_0.gml).
+
 ## Pick the format from data
 
 - Before pitching ideas, search the platform and collect the view count, length and channel of a few hundred recent fan shorts. Group them by format and compare medians. Pitches made without numbers were all rejected.
