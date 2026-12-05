@@ -26,6 +26,7 @@ Open the repository root in Claude Code, Codex, or Hermes Agent. [AGENTS.md](AGE
 
 | Studio project | What you can reuse |
 | --- | --- |
+| [Susie Chose Kris as Her Starter Pokémon](projects/pokemon-bw-starter/) | Reuse the school closet entrance, synchronized portrait dialogue, starter recall and DS battle in a two-edition film renderer. |
 | [Castle Town Maker](projects/castle-town-maker/) | Place Ralsei and Susie on the tile grid, edit dialogue, play as Kris, and trigger Susie's battle. Includes the recorded input sequence and export tools. |
 | [Gerson's rescue](projects/gerson-rescue/) | Stage the post-strike reveal, frame Gerson's laugh, and track Frisk's original face cels onto a supplied moving shot. |
 | [Ralsei's scarf](projects/ralsei-scarf/) | Render the 83-second film, edit its character and sound cues, or reuse the 27-second blooper timeline. |

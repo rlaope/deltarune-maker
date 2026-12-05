@@ -60827,6 +60827,2440 @@
           }
         }
       ]
+    },
+    "pokemon-bw-starter": {
+      "title": "Susie Chose Kris as Her Starter Pokémon",
+      "sourcePack": "pokemon-bw-starter-v3",
+      "description": "School entrance, Dark World arrival, starter selection, Susie’s recall and laugh, Route 1, wild encounter and Pokédex registration. Includes the original audio and the prepared sprite, font and scene assets used in the renderer.",
+      "assets": [
+        {
+          "path": "audio/BOWA1.wav",
+          "sourcePath": "assets/audio/BOWA1.wav",
+          "sha256": "e6fcb8d08ef5cb7438c8bba35d1f42089ede0ea7cbabc05334e87f085fd96876",
+          "bytes": 48840,
+          "kind": "sound-effect",
+          "role": "Poké Ball shake",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1384",
+            "resource": "SEQ_SE_BOWA1",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.276621
+          }
+        },
+        {
+          "path": "audio/BOWA2.wav",
+          "sourcePath": "assets/audio/BOWA2.wav",
+          "sha256": "7500b462a88496ec69c612dd5da7d2c4851df9833cc4f6ca1a35e8cf855222ab",
+          "bytes": 87372,
+          "kind": "sound-effect",
+          "role": "Poké Ball opens",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1383",
+            "resource": "SEQ_SE_BOWA2",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.495057
+          }
+        },
+        {
+          "path": "audio/CANCEL1.wav",
+          "sourcePath": "assets/audio/CANCEL1.wav",
+          "sha256": "569db2ec1c08735b612a4eca8dd27e9f612af3f6589e8968b9d817f787c66fad",
+          "bytes": 53824,
+          "kind": "sound-effect",
+          "role": "Cancel starter selection",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1361",
+            "resource": "SEQ_SE_CANCEL1",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.304875
+          }
+        },
+        {
+          "path": "audio/CLOSE1.wav",
+          "sourcePath": "assets/audio/CLOSE1.wav",
+          "sha256": "bdf8e89fb6b1ead8fa9d162536db364aabd714e3f2e043b50a43e51e36d528d0",
+          "bytes": 43292,
+          "kind": "sound-effect",
+          "role": "Close Pokédex",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1366",
+            "resource": "SEQ_SE_CLOSE1",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.24517
+          }
+        },
+        {
+          "path": "audio/DECIDE1.wav",
+          "sourcePath": "assets/audio/DECIDE1.wav",
+          "sha256": "baf6112928d8fa12b5dab9e4f8337bcc304abd914f6c6f032b5a1466e0ed26d0",
+          "bytes": 92604,
+          "kind": "sound-effect",
+          "role": "Confirm battle command",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1356",
+            "resource": "SEQ_SE_DECIDE1",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.524717
+          }
+        },
+        {
+          "path": "audio/GETTING.wav",
+          "sourcePath": "assets/audio/GETTING.wav",
+          "sha256": "ba5eb35f0a18714a5aa0b49571822047d84be3ee028ea767c1347c554c50bb70",
+          "bytes": 27296,
+          "kind": "sound-effect",
+          "role": "Poké Ball lock",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1396",
+            "resource": "SEQ_SE_GETTING",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.15449
+          }
+        },
+        {
+          "path": "audio/KON.wav",
+          "sourcePath": "assets/audio/KON.wav",
+          "sha256": "ac8468262440eaa441e21c8b37657d5ad3c6aa4dddf7593858a5a361193122a0",
+          "bytes": 139748,
+          "kind": "sound-effect",
+          "role": "Poké Ball bounce",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1387",
+            "resource": "SEQ_SE_KON",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.791973
+          }
+        },
+        {
+          "path": "audio/MESSAGE.wav",
+          "sourcePath": "assets/audio/MESSAGE.wav",
+          "sha256": "bfab55b900e6a04dfbff54b8077a965a90a3c9a3f1149d2a2d19061bd2729248",
+          "bytes": 70980,
+          "kind": "sound-effect",
+          "role": "Advance message",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1351",
+            "resource": "SEQ_SE_MESSAGE",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.402132
+          }
+        },
+        {
+          "path": "audio/NAGERU.wav",
+          "sourcePath": "assets/audio/NAGERU.wav",
+          "sha256": "88c925f7b186ecbb5d488bb6044dbbd3480a42e3bf525a534680bfd8f8a51b6d",
+          "bytes": 156096,
+          "kind": "sound-effect",
+          "role": "Poké Ball throw",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1382",
+            "resource": "SEQ_SE_NAGERU",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.884649
+          }
+        },
+        {
+          "path": "audio/OPEN1.wav",
+          "sourcePath": "assets/audio/OPEN1.wav",
+          "sha256": "600cd067bd3f5cebf51c2e559895e4c00c45c32ab7416179340f9a0eb8fe7fe6",
+          "bytes": 110208,
+          "kind": "sound-effect",
+          "role": "Open starter selection",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1364",
+            "resource": "SEQ_SE_OPEN1",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.624512
+          }
+        },
+        {
+          "path": "audio/SELECT1.wav",
+          "sourcePath": "assets/audio/SELECT1.wav",
+          "sha256": "1ff7a0633d8c5d94bb41c50ed2e7f2b977ae0bd2321577960e80c11df13686b1",
+          "bytes": 32852,
+          "kind": "sound-effect",
+          "role": "Move starter cursor",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1352",
+            "resource": "SEQ_SE_SELECT1",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.185986
+          }
+        },
+        {
+          "path": "audio/TOUJOU_SMALL.wav",
+          "sourcePath": "assets/audio/TOUJOU_SMALL.wav",
+          "sha256": "cc67d7340e1d76b3d7fa8099754928d8b773979906cf167e48db6b277d5ce303",
+          "bytes": 88824,
+          "kind": "sound-effect",
+          "role": "Small arrival on battle platform",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1400",
+            "resource": "SEQ_SE_TOUJOU_SMALL",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 0.503288
+          }
+        },
+        {
+          "path": "audio/W213_01.wav",
+          "sourcePath": "assets/audio/W213_01.wav",
+          "sha256": "b736e12c5aa0c0d87e1d7e39b0c59cc5eb3f1a4a565708b0efc311d5d58b5da9",
+          "bytes": 296344,
+          "kind": "sound-effect",
+          "role": "Attract effect for Compliment",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS sound bank TWL-IRAJ-JPN.2sflib, sequence 1777",
+            "resource": "SEQ_SE_W213_01",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/Pokemon%20Black%20%26%20White%20%28EMU%29.zophar.zip"
+          },
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 1.679705
+          }
+        },
+        {
+          "path": "audio/closet-return.m4a",
+          "sourcePath": "assets/audio/closet-return.m4a",
+          "sha256": "95005b60dfb7a529114293c88240ed984d1aaac049157e4acae482567933033c",
+          "bytes": 38749,
+          "kind": "sound-effect",
+          "role": "Chapter 2 quick return through the school closet",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "AAC stream from Chapter 2 quick return recording",
+            "resource": "closet-return",
+            "url": "https://www.youtube.com/watch?v=6bPd37cEVxI"
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 6.176508
+          }
+        },
+        {
+          "path": "audio/mus_birdnoise.ogg",
+          "sourcePath": "assets/audio/mus_birdnoise.ogg",
+          "sha256": "b91ea1eaa245a3a110ad5f1ecba120f35d36fc1859efce01ab95293693661e5a",
+          "bytes": 426534,
+          "kind": "sound-effect",
+          "role": "School ambience",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Original DELTARUNE game sound",
+            "resource": "mus_birdnoise",
+            "url": "https://raw.githubusercontent.com/Mollomm1/test/ac1db67df09e8ae48572c5de84b4b6ac5ebd1e67/mus/mus_birdnoise.ogg"
+          },
+          "audio": {
+            "codec": "vorbis",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 26.02678
+          }
+        },
+        {
+          "path": "audio/nuvema.mp3",
+          "sourcePath": "assets/audio/nuvema.mp3",
+          "sha256": "17590265ff17613ee3ed1a2f96603964105c9356c5c31f22c1d1021afe891710",
+          "bytes": 4045359,
+          "kind": "music",
+          "role": "Nuvema Town bedroom",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS soundtrack, rendered from the game sound bank",
+            "resource": "106 - Kanoko Town.mp3",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/106%20-%20Kanoko%20Town.mp3"
+          },
+          "audio": {
+            "codec": "mp3",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 101.0
+          }
+        },
+        {
+          "path": "audio/pokeget.mp3",
+          "sourcePath": "assets/audio/pokeget.mp3",
+          "sha256": "0f23acb6c780c481aba3d2efab214d095a90b51b7290cbf283f91f3b9b05048f",
+          "bytes": 165701,
+          "kind": "music",
+          "role": "Starter obtained jingle",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS soundtrack, rendered from the game sound bank",
+            "resource": "999 - (0518) ME_POKEGET.mp3",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/999%20-%20%280518%29%20ME_POKEGET.mp3"
+          },
+          "audio": {
+            "codec": "mp3",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 4.017052
+          }
+        },
+        {
+          "path": "audio/route1.mp3",
+          "sourcePath": "assets/audio/route1.mp3",
+          "sha256": "664e8c882b1f0fa4942f734c8712b8e0916e2cfa3c22f5680d0cc330a714a4be",
+          "bytes": 3325411,
+          "kind": "music",
+          "role": "Route 1 walk",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS soundtrack, rendered from the game sound bank",
+            "resource": "113 - Route 1.mp3",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/113%20-%20Route%201.mp3"
+          },
+          "audio": {
+            "codec": "mp3",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 83.0
+          }
+        },
+        {
+          "path": "audio/snd_closet_impact.ogg",
+          "sourcePath": "assets/audio/snd_closet_impact.ogg",
+          "sha256": "a041d05cf35d235e2bf9fde25a71e06d6e11efce33d4246b30c5d562556d848f",
+          "bytes": 80298,
+          "kind": "sound-effect",
+          "role": "Closet landing impact",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 1 GameMaker resource",
+            "resource": "snd_closet_impact",
+            "revision": "84eb52f0da1f3a7fcc6fed46881fa9003e0aa963",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963/sounds/snd_closet_impact/snd_closet_impact.ogg"
+          },
+          "chapter": 1,
+          "gitBlob": "c81b03de473d14e8060d4f056b8773be41c4090b",
+          "audio": {
+            "codec": "vorbis",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 3.428571
+          }
+        },
+        {
+          "path": "audio/snd_dtrans_drone.ogg",
+          "sourcePath": "assets/audio/snd_dtrans_drone.ogg",
+          "sha256": "f800be1425e584bfb3a602401d7213a83a137d2dd3872ae6cd062aece8eaef2b",
+          "bytes": 192776,
+          "kind": "sound-effect",
+          "role": "Dark World transition pitch rise",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "snd_dtrans_drone",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sounds/snd_dtrans_drone/snd_dtrans_drone.ogg"
+          },
+          "chapter": 2,
+          "gitBlob": "7c97c4c983650b1cd46a37b2e7b317e8f563ea11",
+          "audio": {
+            "codec": "vorbis",
+            "sampleRate": 48000,
+            "channels": 2,
+            "durationSeconds": 9.548083
+          }
+        },
+        {
+          "path": "audio/snd_dtrans_flip.ogg",
+          "sourcePath": "assets/audio/snd_dtrans_flip.ogg",
+          "sha256": "53c83f9a19ad956a22312941dcf6492e48bd43bf7de22fc2683dded6ac0e35b8",
+          "bytes": 38277,
+          "kind": "sound-effect",
+          "role": "Dark World transition flip",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "snd_dtrans_flip",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sounds/snd_dtrans_flip/snd_dtrans_flip.ogg"
+          },
+          "chapter": 2,
+          "gitBlob": "fa90dc0d10685d30c5b8323627148b783d2a9798",
+          "audio": {
+            "codec": "vorbis",
+            "sampleRate": 48000,
+            "channels": 2,
+            "durationSeconds": 5.858979
+          }
+        },
+        {
+          "path": "audio/snd_dtrans_square.ogg",
+          "sourcePath": "assets/audio/snd_dtrans_square.ogg",
+          "sha256": "bed1ee68a913c8900ef63fe6032728833362706f0e98b72e7a5b53965bc9b1cd",
+          "bytes": 27509,
+          "kind": "sound-effect",
+          "role": "Expanding squares at entry",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "snd_dtrans_square",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sounds/snd_dtrans_square/snd_dtrans_square.ogg"
+          },
+          "chapter": 2,
+          "gitBlob": "026d44d9f50a906f3c183a3d5148bb4317504a0d",
+          "audio": {
+            "codec": "vorbis",
+            "sampleRate": 48000,
+            "channels": 2,
+            "durationSeconds": 1.122958
+          }
+        },
+        {
+          "path": "audio/snd_dtrans_twinkle.ogg",
+          "sourcePath": "assets/audio/snd_dtrans_twinkle.ogg",
+          "sha256": "af31b48ba91d8932728027d5f5fac8e4a47e4f0ca88e68827ccb1be1376209e5",
+          "bytes": 53497,
+          "kind": "sound-effect",
+          "role": "Dark World transition streaks",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "snd_dtrans_twinkle",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sounds/snd_dtrans_twinkle/snd_dtrans_twinkle.ogg"
+          },
+          "chapter": 2,
+          "gitBlob": "a3e726046939a3f69996cccf86578c4f1a382605",
+          "audio": {
+            "codec": "vorbis",
+            "sampleRate": 48000,
+            "channels": 2,
+            "durationSeconds": 1.268312
+          }
+        },
+        {
+          "path": "audio/snd_locker.wav",
+          "sourcePath": "assets/audio/snd_locker.wav",
+          "sha256": "8423c919c6fd9caeb22b14730097a20cb919eaa0154f17c4e3028cb8997c6e31",
+          "bytes": 259132,
+          "kind": "sound-effect",
+          "role": "School closet door opens",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 1 GameMaker resource",
+            "resource": "snd_locker",
+            "revision": "84eb52f0da1f3a7fcc6fed46881fa9003e0aa963",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963/sounds/snd_locker/snd_locker"
+          },
+          "chapter": 1,
+          "gitBlob": "5c4099aef7641e0d871d37427274f39b0df7fdf4",
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 1.468753
+          }
+        },
+        {
+          "path": "audio/snd_step1.wav",
+          "sourcePath": "assets/audio/snd_step1.wav",
+          "sha256": "22915a0e1498dab8da714e7751ea5e21a825517fa6332fb07093053bbe70711c",
+          "bytes": 151244,
+          "kind": "sound-effect",
+          "role": "School footsteps, first plant",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 1 GameMaker resource",
+            "resource": "snd_step1",
+            "revision": "84eb52f0da1f3a7fcc6fed46881fa9003e0aa963",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963/sounds/snd_step1/snd_step1"
+          },
+          "chapter": 1,
+          "gitBlob": "7c92bdac2d6202cef91bad2d4ff984746a01f8b4",
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 1,
+            "durationSeconds": 1.714286
+          }
+        },
+        {
+          "path": "audio/snd_step2.wav",
+          "sourcePath": "assets/audio/snd_step2.wav",
+          "sha256": "ef22d8238fb05e5a244f98531e1afc543dc905be7dbc650828b738f2ca674a63",
+          "bytes": 151244,
+          "kind": "sound-effect",
+          "role": "School footsteps, second plant",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 1 GameMaker resource",
+            "resource": "snd_step2",
+            "revision": "84eb52f0da1f3a7fcc6fed46881fa9003e0aa963",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963/sounds/snd_step2/snd_step2"
+          },
+          "chapter": 1,
+          "gitBlob": "6acc5778af06c25df93ec1e463819889b253d377",
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 1,
+            "durationSeconds": 1.714286
+          }
+        },
+        {
+          "path": "audio/snd_suslaugh.wav",
+          "sourcePath": "assets/audio/snd_suslaugh.wav",
+          "sha256": "a7ed00955bf7106e5a874fe099ed7c0fda40cc7482737ed608c579c3b5643042",
+          "bytes": 132344,
+          "kind": "voice",
+          "role": "Susie laugh after recalling Kris",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 1 GameMaker resource",
+            "resource": "snd_suslaugh",
+            "revision": "84eb52f0da1f3a7fcc6fed46881fa9003e0aa963",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963/sounds/snd_suslaugh/snd_suslaugh"
+          },
+          "actor": "Susie",
+          "chapter": 1,
+          "gitBlob": "418e0af6b0a9d21f1c006d361541a53cca87c40e",
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 1,
+            "durationSeconds": 1.5
+          }
+        },
+        {
+          "path": "audio/snd_txtber.wav",
+          "sourcePath": "assets/audio/snd_txtber.wav",
+          "sha256": "65c49772a8316476c56961966719fa9ba818da9354fe98ac24146e6df9f4b8cd",
+          "bytes": 17650,
+          "kind": "voice",
+          "role": "Berdly dialogue writer and wild cry",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DELTARUNE snd_txtber sample from chapter-sprites, file snd/snd_txtber.wav",
+            "resource": "snd_txtber"
+          },
+          "actor": "Berdly",
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 48000,
+            "channels": 1,
+            "durationSeconds": 0.183042
+          }
+        },
+        {
+          "path": "audio/snd_txtsus.wav",
+          "sourcePath": "assets/audio/snd_txtsus.wav",
+          "sha256": "bec43c4daca177164313d6d31a1d49abee1ef6996bd376a3ac8e2a26275f4a58",
+          "bytes": 11464,
+          "kind": "voice",
+          "role": "Susie dialogue writer",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 1 GameMaker resource",
+            "resource": "snd_txtsus",
+            "revision": "84eb52f0da1f3a7fcc6fed46881fa9003e0aa963",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963/sounds/snd_txtsus/snd_txtsus"
+          },
+          "actor": "Susie",
+          "chapter": 1,
+          "gitBlob": "8e106f00353798c2314cec09f692fc42ea8ba444",
+          "audio": {
+            "codec": "pcm_s16le",
+            "sampleRate": 44100,
+            "channels": 1,
+            "durationSeconds": 0.129478
+          }
+        },
+        {
+          "path": "audio/sources.json",
+          "sourcePath": "assets/audio/sources.json",
+          "sha256": "8aeaeec93a4c843a87a6c19267b12839ed072dde7530e6900a4e65afde21a58f",
+          "bytes": 3825,
+          "kind": "provenance",
+          "role": "Audio source and preparation records",
+          "game": "Studio documentation",
+          "rightsHolder": "Deltarune Maker contributors",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Studio production documentation",
+            "resource": "audio/sources.json"
+          }
+        },
+        {
+          "path": "audio/victory.mp3",
+          "sourcePath": "assets/audio/victory.mp3",
+          "sha256": "a6fcaadbe40ccb92657a87db38e129f9fe9ededac49da406745f5f14f8d1edf5",
+          "bytes": 1445688,
+          "kind": "music",
+          "role": "Wild battle victory",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS soundtrack, rendered from the game sound bank",
+            "resource": "115 - Victory Against Wild Pokémon.mp3",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/115%20-%20Victory%20Against%20Wild%20Pok%C3%A9mon.mp3"
+          },
+          "audio": {
+            "codec": "mp3",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 36.0
+          }
+        },
+        {
+          "path": "audio/wild.mp3",
+          "sourcePath": "assets/audio/wild.mp3",
+          "sha256": "f4426455b22c79e8e37fc99a7ee13302076802cd9a02716405eb1c26b32f7da2",
+          "bytes": 4964888,
+          "kind": "music",
+          "role": "Wild encounter and battle",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "DS soundtrack, rendered from the game sound bank",
+            "resource": "114 - Battle! Wild Pokémon.mp3",
+            "url": "https://fi.zophar.net/soundfiles/nintendo-ds-2sf/pokemon-black-white/114%20-%20Battle%21%20Wild%20Pok%C3%A9mon.mp3"
+          },
+          "audio": {
+            "codec": "mp3",
+            "sampleRate": 44100,
+            "channels": 2,
+            "durationSeconds": 124.0
+          }
+        },
+        {
+          "path": "battle/HPBAR_Ally.png",
+          "sourcePath": "assets/battle/HPBAR_Ally.png",
+          "sha256": "b91dbb15b5527810ce0d142e3d2c619dc5f5d41d1a51d3a6b53b2b4311ff8591",
+          "bytes": 796,
+          "kind": "interface",
+          "role": "Ally battle HP panel",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "BW screenshot HUD templates with custom names, levels and values",
+            "resource": "HPBAR_Ally"
+          },
+          "dimensions": {
+            "width": 120,
+            "height": 20
+          }
+        },
+        {
+          "path": "battle/HPBAR_Foe.png",
+          "sourcePath": "assets/battle/HPBAR_Foe.png",
+          "sha256": "d71e42b7c6bec6c430dc14982a25ff367251ed80e36ac97c3621cc4f9d481830",
+          "bytes": 639,
+          "kind": "interface",
+          "role": "Opponent battle HP panel",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "BW screenshot HUD templates with custom names, levels and values",
+            "resource": "HPBAR_Foe"
+          },
+          "dimensions": {
+            "width": 125,
+            "height": 13
+          }
+        },
+        {
+          "path": "battle/ball.png",
+          "sourcePath": "assets/battle/ball.png",
+          "sha256": "d409569fd03ecbe17eaee98ad4bce2ea2fdfc7dda6e065073fa90acb596d8b6a",
+          "bytes": 771,
+          "kind": "sprite",
+          "role": "Poké Ball for throw, release and capture",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Capture reference and ball sprite",
+            "resource": "ball",
+            "url": "https://www.youtube.com/watch?v=MsAlLtz8bCM&t=20s"
+          },
+          "dimensions": {
+            "width": 15,
+            "height": 15
+          }
+        },
+        {
+          "path": "battle/berdlyb_idle-00.png",
+          "sourcePath": "assets/battle/berdlyb_idle-00.png",
+          "sha256": "5af5143d7abacbdf0173046b5fb401687c95362d217eeab7e679f420c31b087c",
+          "bytes": 1510,
+          "kind": "sprite",
+          "role": "Berdly battle idle",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_berdlyb_idle",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_berdlyb_idle/71c182c4-6b39-48a6-b744-51a5a41532d1.png"
+          },
+          "actor": "Berdly",
+          "facing": "left",
+          "animation": "battle idle",
+          "frame": 0,
+          "chapter": 2,
+          "gitBlob": "b43ad9d9520bc6dada85c0765ce06fb07126cb9d",
+          "dimensions": {
+            "width": 54,
+            "height": 43
+          }
+        },
+        {
+          "path": "battle/berdlyb_idle-01.png",
+          "sourcePath": "assets/battle/berdlyb_idle-01.png",
+          "sha256": "db2cacf5936bdbf10a77e102cadaafddea37fde938c7900429c192c5cde0e5cb",
+          "bytes": 1560,
+          "kind": "sprite",
+          "role": "Berdly battle idle",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_berdlyb_idle",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_berdlyb_idle/56a64e1a-f08e-42b2-b340-71f9deac6e8c.png"
+          },
+          "actor": "Berdly",
+          "facing": "left",
+          "animation": "battle idle",
+          "frame": 1,
+          "chapter": 2,
+          "gitBlob": "26bd3c3533d07e2ac54100fde883608ee7888c27",
+          "dimensions": {
+            "width": 54,
+            "height": 43
+          }
+        },
+        {
+          "path": "battle/berdlyb_idle-02.png",
+          "sourcePath": "assets/battle/berdlyb_idle-02.png",
+          "sha256": "4691acbf80f03e06633ed7b143378a1c2f70473516b9f36e46fb634afc58a0fc",
+          "bytes": 1567,
+          "kind": "sprite",
+          "role": "Berdly battle idle",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_berdlyb_idle",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_berdlyb_idle/792046ab-51fa-40d0-ad90-917d70cbbb1c.png"
+          },
+          "actor": "Berdly",
+          "facing": "left",
+          "animation": "battle idle",
+          "frame": 2,
+          "chapter": 2,
+          "gitBlob": "976e0e93c8f57a900fbdd69e1ec4cce9ae1ecab5",
+          "dimensions": {
+            "width": 54,
+            "height": 43
+          }
+        },
+        {
+          "path": "battle/berdlyb_idle-03.png",
+          "sourcePath": "assets/battle/berdlyb_idle-03.png",
+          "sha256": "1c92d830925f1b40df5a6e2ad53570d749cf11c849d0193104feab91a3699c9e",
+          "bytes": 1502,
+          "kind": "sprite",
+          "role": "Berdly battle idle",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_berdlyb_idle",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_berdlyb_idle/4996c02b-b3e8-41f0-9889-b4e2ccf9b869.png"
+          },
+          "actor": "Berdly",
+          "facing": "left",
+          "animation": "battle idle",
+          "frame": 3,
+          "chapter": 2,
+          "gitBlob": "78117397ff132158e65608ce894b84fe6ada0af3",
+          "dimensions": {
+            "width": 54,
+            "height": 43
+          }
+        },
+        {
+          "path": "battle/berdlyb_idle-04.png",
+          "sourcePath": "assets/battle/berdlyb_idle-04.png",
+          "sha256": "02d18b8959336b857efef4ab649e3881d6d0811555ec723ccb7909f2580f791b",
+          "bytes": 1498,
+          "kind": "sprite",
+          "role": "Berdly battle idle",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_berdlyb_idle",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_berdlyb_idle/12501f3d-07cc-4ba9-a39a-675418d86bf9.png"
+          },
+          "actor": "Berdly",
+          "facing": "left",
+          "animation": "battle idle",
+          "frame": 4,
+          "chapter": 2,
+          "gitBlob": "38321c2e18599b54d3b34bf471b19d024f654dc7",
+          "dimensions": {
+            "width": 54,
+            "height": 43
+          }
+        },
+        {
+          "path": "battle/berdlyb_shocked_battle-00.png",
+          "sourcePath": "assets/battle/berdlyb_shocked_battle-00.png",
+          "sha256": "817b56397485dcc66b37c8de55554dd232a1321c66f2f28d4fb10e035ab599b7",
+          "bytes": 1158,
+          "kind": "sprite",
+          "role": "Berdly shocked",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_berdlyb_shocked_battle",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_berdlyb_shocked_battle/017a4489-60eb-4469-adad-f73c725dd5cb.png"
+          },
+          "actor": "Berdly",
+          "facing": "left",
+          "animation": "shocked",
+          "frame": 0,
+          "chapter": 2,
+          "gitBlob": "b0128d5d981b0536db6ca8136f0e9da64b7a175a",
+          "dimensions": {
+            "width": 32,
+            "height": 37
+          }
+        },
+        {
+          "path": "battle/fight.png",
+          "sourcePath": "assets/battle/fight.png",
+          "sha256": "7935d40c3f3aba96f507f74339dc3ba3f9a3e04c8546916d10bbc66fb25b168b",
+          "bytes": 46496,
+          "kind": "interface",
+          "role": "Fight command menu",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Isolated battle stage and Fight screen from a spring Route 1 encounter",
+            "resource": "fight",
+            "url": "https://www.youtube.com/watch?v=js9D2jG3Zag&t=33s"
+          },
+          "dimensions": {
+            "width": 256,
+            "height": 192
+          }
+        },
+        {
+          "path": "battle/font.json",
+          "sourcePath": "assets/battle/font.json",
+          "sha256": "a4d2ef8733fce84bbe6743bd1b164d18be1d5b2defc726cad5f9f498223b2b59",
+          "bytes": 9439,
+          "kind": "font",
+          "role": "Battle bitmap font and glyph spacing",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "BW glyphs and spacing",
+            "resource": "font",
+            "url": "https://github.com/Kermalis/PokemonBattleEngine/tree/master/Shared%20Assets/FONT"
+          }
+        },
+        {
+          "path": "battle/font.png",
+          "sourcePath": "assets/battle/font.png",
+          "sha256": "6a85f96c6a352eabf370159ebd5e259963c197825b2b5738fc392658d1451a93",
+          "bytes": 6986,
+          "kind": "font",
+          "role": "Battle bitmap font and glyph spacing",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "BW glyphs and spacing",
+            "resource": "font",
+            "url": "https://github.com/Kermalis/PokemonBattleEngine/tree/master/Shared%20Assets/FONT"
+          },
+          "dimensions": {
+            "width": 256,
+            "height": 144
+          }
+        },
+        {
+          "path": "battle/horizon.png",
+          "sourcePath": "assets/battle/horizon.png",
+          "sha256": "59333925152a15ece600939ad217e724eeed0c0f433b7f46c3d5c49652e4558d",
+          "bytes": 20344,
+          "kind": "background",
+          "role": "Spring Route 1 battle horizon",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Isolated battle stage and Fight screen from a spring Route 1 encounter",
+            "resource": "horizon",
+            "url": "https://www.youtube.com/watch?v=js9D2jG3Zag&t=33s"
+          },
+          "dimensions": {
+            "width": 256,
+            "height": 142
+          }
+        },
+        {
+          "path": "battle/krisb_act-00.png",
+          "sourcePath": "assets/battle/krisb_act-00.png",
+          "sha256": "eae74aefd70a14ef8ba3bc3cc4a38be36ac37a4356b89c7cfcad43af8729f6a6",
+          "bytes": 1035,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/cdedc4df-bf9d-43ca-a707-ce2bf3782399.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 0,
+          "chapter": 2,
+          "gitBlob": "d267fb373c3db0cdef7c2f706b511fa53c3111e8",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisb_act-01.png",
+          "sourcePath": "assets/battle/krisb_act-01.png",
+          "sha256": "efd116c1e462043dca0f0939016187aaa38134eb9f54150afc74948b34afc02a",
+          "bytes": 1087,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/1fb89d81-9fe2-480a-b44a-5dda6db81368.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 1,
+          "chapter": 2,
+          "gitBlob": "260939ec83960843cdee4ce0237e2b9f660a9659",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisb_act-02.png",
+          "sourcePath": "assets/battle/krisb_act-02.png",
+          "sha256": "a574ab78e4f7c7ef50d6010b83972a5137630492fdabffb655f177bb5753e311",
+          "bytes": 1070,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/1b969e1e-ecea-4383-82bd-60929a1b126d.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 2,
+          "chapter": 2,
+          "gitBlob": "a0a7a0492fb6e4a7151061b1ccc2ec34dab75ebd",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisb_act-03.png",
+          "sourcePath": "assets/battle/krisb_act-03.png",
+          "sha256": "6b6c84d9fa6766e7838f54d0d9f12351e43552e6ad28252ae5c207eca79eb383",
+          "bytes": 1123,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/f5f5ea8f-a6bc-4788-a7dc-3d439ff63818.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 3,
+          "chapter": 2,
+          "gitBlob": "b533affa5eb9da5e82ae97424a956defcee5c751",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisb_act-04.png",
+          "sourcePath": "assets/battle/krisb_act-04.png",
+          "sha256": "2fa7867ec24171514fb7ff532e0324be3d4957c543afee0345337ac3268138d9",
+          "bytes": 1085,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/9c1a274e-5c50-4b27-8646-5bf8d9c33aed.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 4,
+          "chapter": 2,
+          "gitBlob": "81f558de0957f770f430d2fdd7ee9b323dc5cb1e",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisb_act-05.png",
+          "sourcePath": "assets/battle/krisb_act-05.png",
+          "sha256": "935504564d65eac30a2ec59c69e6da67a89db24682a210c47b00d970476acea8",
+          "bytes": 1039,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/5044de5b-4b5e-4318-a786-56adba8f150c.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 5,
+          "chapter": 2,
+          "gitBlob": "bafca4805da2a7344d226b4be645d2cf038f7f51",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisb_act-06.png",
+          "sourcePath": "assets/battle/krisb_act-06.png",
+          "sha256": "5b5aafbe902957934dcd4eb30a3ad6a00f94cdb5aae1a07e4e6bb46cabd0f6a5",
+          "bytes": 1013,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/83c718f5-54b4-43c1-b0e2-f3871e49c3af.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 6,
+          "chapter": 2,
+          "gitBlob": "7a05da909b3dfd8850d7f9f7c711e96c22ffed27",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisb_act-07.png",
+          "sourcePath": "assets/battle/krisb_act-07.png",
+          "sha256": "5b5aafbe902957934dcd4eb30a3ad6a00f94cdb5aae1a07e4e6bb46cabd0f6a5",
+          "bytes": 1013,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/83c718f5-54b4-43c1-b0e2-f3871e49c3af.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 7,
+          "chapter": 2,
+          "gitBlob": "7a05da909b3dfd8850d7f9f7c711e96c22ffed27",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisb_act-08.png",
+          "sourcePath": "assets/battle/krisb_act-08.png",
+          "sha256": "203843acb0d438cf87cec82845c43a5f93550effc727d5c14ed43fa0557279d1",
+          "bytes": 1078,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/5fa1deb0-2dea-422e-aa50-441ec80e3f09.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 8,
+          "chapter": 2,
+          "gitBlob": "9d66f51d38365b4206a59b109633973cea313beb",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisb_act-09.png",
+          "sourcePath": "assets/battle/krisb_act-09.png",
+          "sha256": "cea60b06c27f0aa3d1679544a21bf232689a72fcede7b0513b32b95af2ccd98e",
+          "bytes": 1055,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/4337ed79-06a8-44a8-974f-5127cac0b4cd.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 9,
+          "chapter": 2,
+          "gitBlob": "14f7482612f18e0008a2ad7b6ea6d558e737e321",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisb_act-10.png",
+          "sourcePath": "assets/battle/krisb_act-10.png",
+          "sha256": "51eff251d8355a3a84b0d12ee53c30de17fcdb15becd79a87275ef636c2f1ed9",
+          "bytes": 1018,
+          "kind": "sprite",
+          "role": "Kris ACT",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisb_act",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisb_act/bb8a4fc0-2a06-4e14-9748-d80622aabcf4.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "ACT",
+          "frame": 10,
+          "chapter": 2,
+          "gitBlob": "44e595fcdcee2274f84b5d95d3865fca345a552e",
+          "dimensions": {
+            "width": 63,
+            "height": 44
+          }
+        },
+        {
+          "path": "battle/krisr_dark-00.png",
+          "sourcePath": "assets/battle/krisr_dark-00.png",
+          "sha256": "7ea8798766288988456cf34edc9a6d781ffd0b9f59488fa9ed64f9c6656ede58",
+          "bytes": 703,
+          "kind": "sprite",
+          "role": "Kris walk",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisr_dark",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisr_dark/2609abc7-8667-4e6d-8b55-2a9f13f0fa31.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "walk",
+          "frame": 0,
+          "chapter": 2,
+          "gitBlob": "f1d71d61cc50262f5a9cd1a46d39722da8715a59",
+          "dimensions": {
+            "width": 19,
+            "height": 38
+          }
+        },
+        {
+          "path": "battle/krisr_dark-01.png",
+          "sourcePath": "assets/battle/krisr_dark-01.png",
+          "sha256": "cfa8d011f151349a037ea9a110f2c46ab82bb3d5112750211f5d2fe56d053268",
+          "bytes": 731,
+          "kind": "sprite",
+          "role": "Kris walk",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisr_dark",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisr_dark/666d9b37-f961-4179-9c4c-fb8167b86cb5.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "walk",
+          "frame": 1,
+          "chapter": 2,
+          "gitBlob": "edce32a221d5fbcf8d9435eb5493d92bc06a2bc9",
+          "dimensions": {
+            "width": 19,
+            "height": 38
+          }
+        },
+        {
+          "path": "battle/krisr_dark-02.png",
+          "sourcePath": "assets/battle/krisr_dark-02.png",
+          "sha256": "7ea8798766288988456cf34edc9a6d781ffd0b9f59488fa9ed64f9c6656ede58",
+          "bytes": 703,
+          "kind": "sprite",
+          "role": "Kris walk",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisr_dark",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisr_dark/2609abc7-8667-4e6d-8b55-2a9f13f0fa31.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "walk",
+          "frame": 2,
+          "chapter": 2,
+          "gitBlob": "f1d71d61cc50262f5a9cd1a46d39722da8715a59",
+          "dimensions": {
+            "width": 19,
+            "height": 38
+          }
+        },
+        {
+          "path": "battle/krisr_dark-03.png",
+          "sourcePath": "assets/battle/krisr_dark-03.png",
+          "sha256": "7b0780fbc331b243c4f4412ab9e78dd8e4242f55f4b9c6893033e59ffa77d1c3",
+          "bytes": 736,
+          "kind": "sprite",
+          "role": "Kris walk",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisr_dark",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisr_dark/14096438-4ae9-4201-8992-1d1b2e932f84.png"
+          },
+          "actor": "Kris",
+          "facing": "right",
+          "animation": "walk",
+          "frame": 3,
+          "chapter": 2,
+          "gitBlob": "d377e660e4cf06c8c4b96ba4f3786021143963fa",
+          "dimensions": {
+            "width": 19,
+            "height": 38
+          }
+        },
+        {
+          "path": "battle/krisu_dark-00.png",
+          "sourcePath": "assets/battle/krisu_dark-00.png",
+          "sha256": "db9a18e909d81dd9eb0ddc1ba5083a592275897daf842bbd7910f8e167aa2ae8",
+          "bytes": 656,
+          "kind": "sprite",
+          "role": "Kris walk",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisu_dark",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisu_dark/9835b6f7-7b3b-4aee-aa25-a074997ea2d6.png"
+          },
+          "actor": "Kris",
+          "facing": "up",
+          "animation": "walk",
+          "frame": 0,
+          "chapter": 2,
+          "gitBlob": "906822a718dae7878e1aa4c74324cc58dac4a0d0",
+          "dimensions": {
+            "width": 19,
+            "height": 38
+          }
+        },
+        {
+          "path": "battle/krisu_dark-01.png",
+          "sourcePath": "assets/battle/krisu_dark-01.png",
+          "sha256": "5cefe70c9c87ce8fc08e769e923aca535d92559d91849dc898448b9bfdf199d8",
+          "bytes": 670,
+          "kind": "sprite",
+          "role": "Kris walk",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisu_dark",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisu_dark/de918f68-db1c-4c12-a5f8-db9b7b9e7c66.png"
+          },
+          "actor": "Kris",
+          "facing": "up",
+          "animation": "walk",
+          "frame": 1,
+          "chapter": 2,
+          "gitBlob": "da7fac7e592ee9caaa5795ba7d1ad82a940bab4a",
+          "dimensions": {
+            "width": 19,
+            "height": 38
+          }
+        },
+        {
+          "path": "battle/krisu_dark-02.png",
+          "sourcePath": "assets/battle/krisu_dark-02.png",
+          "sha256": "db9a18e909d81dd9eb0ddc1ba5083a592275897daf842bbd7910f8e167aa2ae8",
+          "bytes": 656,
+          "kind": "sprite",
+          "role": "Kris walk",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisu_dark",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisu_dark/9835b6f7-7b3b-4aee-aa25-a074997ea2d6.png"
+          },
+          "actor": "Kris",
+          "facing": "up",
+          "animation": "walk",
+          "frame": 2,
+          "chapter": 2,
+          "gitBlob": "906822a718dae7878e1aa4c74324cc58dac4a0d0",
+          "dimensions": {
+            "width": 19,
+            "height": 38
+          }
+        },
+        {
+          "path": "battle/krisu_dark-03.png",
+          "sourcePath": "assets/battle/krisu_dark-03.png",
+          "sha256": "78be6dedfd50d32bee22dcaf2a3c5fa8efa37813803292afc13bf05e3a99fa7b",
+          "bytes": 662,
+          "kind": "sprite",
+          "role": "Kris walk",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_krisu_dark",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_krisu_dark/eb212a05-1885-455f-b126-702dbc7cd1f6.png"
+          },
+          "actor": "Kris",
+          "facing": "up",
+          "animation": "walk",
+          "frame": 3,
+          "chapter": 2,
+          "gitBlob": "7e8e062e439b3962871f9a92d58787b46096282b",
+          "dimensions": {
+            "width": 19,
+            "height": 38
+          }
+        },
+        {
+          "path": "battle/platform.png",
+          "sourcePath": "assets/battle/platform.png",
+          "sha256": "9599349612030bece7d0be13c5512b1e7079d07899703d9f3e17f7513409673b",
+          "bytes": 7789,
+          "kind": "background",
+          "role": "Spring Route 1 battle platform",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Isolated battle stage and Fight screen from a spring Route 1 encounter",
+            "resource": "platform",
+            "url": "https://www.youtube.com/watch?v=js9D2jG3Zag&t=33s"
+          },
+          "dimensions": {
+            "width": 134,
+            "height": 34
+          }
+        },
+        {
+          "path": "battle/sources.json",
+          "sourcePath": "assets/battle/sources.json",
+          "sha256": "4e5f2eb63bf4c9e2f8c04f70f0fb376595cde25d0ecef5ec14161e2822ec6fea",
+          "bytes": 1361,
+          "kind": "provenance",
+          "role": "Battle source and preparation records",
+          "game": "Studio documentation",
+          "rightsHolder": "Deltarune Maker contributors",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Studio production documentation",
+            "resource": "battle/sources.json"
+          }
+        },
+        {
+          "path": "battle/susie_point_right-00.png",
+          "sourcePath": "assets/battle/susie_point_right-00.png",
+          "sha256": "47c44ebf2e796d8134d26a8c5dfa6900bc82995252a83dbf98677cef4a1a624e",
+          "bytes": 939,
+          "kind": "sprite",
+          "role": "Susie points right to send out the starter, eyes visible",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_susie_point_right",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_susie_point_right/c4cf5c76-b1f6-4efe-b7e5-354c4ed713ac.png"
+          },
+          "actor": "Susie",
+          "facing": "right",
+          "animation": "point",
+          "frame": 0,
+          "chapter": 2,
+          "gitBlob": "ac095db514aeb3fe59efa07f37f72936b0673239",
+          "dimensions": {
+            "width": 36,
+            "height": 41
+          }
+        },
+        {
+          "path": "dex/flying.png",
+          "sourcePath": "assets/dex/flying.png",
+          "sha256": "c14da339c1031ee475ad012cf46d9de0617a9c4c8a9e6fa16ff6dfb3b434ae95",
+          "bytes": 396,
+          "kind": "interface",
+          "role": "Pokédex Flying type icon",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Prepared dex asset from the starter production",
+            "resource": "flying",
+            "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/types/generation-v/black-white/3.png"
+          },
+          "dimensions": {
+            "width": 32,
+            "height": 12
+          }
+        },
+        {
+          "path": "dex/registration.png",
+          "sourcePath": "assets/dex/registration.png",
+          "sha256": "4fae26ee857c80b1db16696f32cfdccec1dbaaf917153fb28bf2f191020ad7b2",
+          "bytes": 30109,
+          "kind": "interface",
+          "role": "Pokédex registration screen",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Registration after a Route 1 capture, 33–39 s. Native top screen isolated, original species and text cleared, BW flying type inserted. Script replaces sprite and description and stages silhouette reveal.",
+            "resource": "registration",
+            "url": "https://www.youtube.com/watch?v=MsAlLtz8bCM&t=36s"
+          },
+          "dimensions": {
+            "width": 256,
+            "height": 192
+          }
+        },
+        {
+          "path": "dex/sources.json",
+          "sourcePath": "assets/dex/sources.json",
+          "sha256": "942bf2944c33290853ce8a62f1c3813231a6b72f23f78249d4bb7b30d0ca99f2",
+          "bytes": 429,
+          "kind": "provenance",
+          "role": "Dex source and preparation records",
+          "game": "Studio documentation",
+          "rightsHolder": "Deltarune Maker contributors",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Studio production documentation",
+            "resource": "dex/sources.json"
+          }
+        },
+        {
+          "path": "dialogue/box-left.png",
+          "sourcePath": "assets/dialogue/box-left.png",
+          "sha256": "1bf24592f9a4fb49a193b21e469975fe64116511e07359c90334b9d980e30115",
+          "bytes": 321,
+          "kind": "interface",
+          "role": "Native dialogue frame box left",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_textbox_left",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_textbox_left/c17cbe8b-797a-4e80-8783-7a0e1b2294ec.png"
+          },
+          "chapter": 2,
+          "gitBlob": "06e7937c5d631cde8d06dde782f1a3c159bad2c3",
+          "dimensions": {
+            "width": 16,
+            "height": 1
+          }
+        },
+        {
+          "path": "dialogue/box-top.png",
+          "sourcePath": "assets/dialogue/box-top.png",
+          "sha256": "7fc92e27b8d9de36062ce8b2706e9150510347d695b47d51c5a01d181251df54",
+          "bytes": 323,
+          "kind": "interface",
+          "role": "Native dialogue frame box top",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_textbox_top",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_textbox_top/8e0b6616-d176-44e0-8d9e-c449e1ce6fd7.png"
+          },
+          "chapter": 2,
+          "gitBlob": "c6a5696afd757a8db2b094a8dc21ae2f1e98981a",
+          "dimensions": {
+            "width": 1,
+            "height": 16
+          }
+        },
+        {
+          "path": "dialogue/corner-0.png",
+          "sourcePath": "assets/dialogue/corner-0.png",
+          "sha256": "2a90f0d74d5cb083f3a0a16cf72a1939a28ed02abcf082bba83fb8423dbc3870",
+          "bytes": 468,
+          "kind": "interface",
+          "role": "Native dialogue frame corner 0",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_textbox_topleft",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_textbox_topleft/188e5f52-867f-4a5f-8417-ba5576bfe5ce.png"
+          },
+          "chapter": 2,
+          "gitBlob": "6139a88c3380cd847d3d9004a4e0d0a1a4fc6951",
+          "dimensions": {
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "path": "dialogue/corner-1.png",
+          "sourcePath": "assets/dialogue/corner-1.png",
+          "sha256": "02d8e21507bf04e83a3ebb4f3491878d38edb595af3d4800bcb5908b188925ef",
+          "bytes": 480,
+          "kind": "interface",
+          "role": "Native dialogue frame corner 1",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_textbox_topleft",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_textbox_topleft/99f00cb4-b006-4d5c-975a-0f0a53464866.png"
+          },
+          "chapter": 2,
+          "gitBlob": "ac48b0677396e5473532e06bbcbde6d42d644fa0",
+          "dimensions": {
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "path": "dialogue/corner-2.png",
+          "sourcePath": "assets/dialogue/corner-2.png",
+          "sha256": "5989b3a0d02ef0a53c730757903b7fa584790abc5498847a30ece9401ed44949",
+          "bytes": 479,
+          "kind": "interface",
+          "role": "Native dialogue frame corner 2",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_textbox_topleft",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_textbox_topleft/279b18c7-160c-4eaf-a244-20b1ed51258a.png"
+          },
+          "chapter": 2,
+          "gitBlob": "8b41dc66efee1a2beae3fbbab2da00559a23e325",
+          "dimensions": {
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "path": "dialogue/corner-3.png",
+          "sourcePath": "assets/dialogue/corner-3.png",
+          "sha256": "0ec10c238f2978dc6f2993955e3f50c2adb1284679e7ab70a5f22b46c69ca515",
+          "bytes": 479,
+          "kind": "interface",
+          "role": "Native dialogue frame corner 3",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_textbox_topleft",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_textbox_topleft/80dffe81-17b4-4866-99db-6cb44e18e63e.png"
+          },
+          "chapter": 2,
+          "gitBlob": "f97294c083872b7c8a14f4048c58745b6ee650cb",
+          "dimensions": {
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "path": "dialogue/corner-4.png",
+          "sourcePath": "assets/dialogue/corner-4.png",
+          "sha256": "d778bcc589e2be61b2e98f4835fc36e93ab5c07bf1c0c1a188284508ead8027f",
+          "bytes": 468,
+          "kind": "interface",
+          "role": "Native dialogue frame corner 4",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_textbox_topleft",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_textbox_topleft/a15401eb-70c7-4fa4-a751-1f6e70f22aad.png"
+          },
+          "chapter": 2,
+          "gitBlob": "addc40364e3e153205589eb1718c0da8bad727f8",
+          "dimensions": {
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "path": "dialogue/corner-5.png",
+          "sourcePath": "assets/dialogue/corner-5.png",
+          "sha256": "0ec10c238f2978dc6f2993955e3f50c2adb1284679e7ab70a5f22b46c69ca515",
+          "bytes": 479,
+          "kind": "interface",
+          "role": "Native dialogue frame corner 5",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_textbox_topleft",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_textbox_topleft/48ce0759-f9dc-4d0b-a632-454099d433c5.png"
+          },
+          "chapter": 2,
+          "gitBlob": "f97294c083872b7c8a14f4048c58745b6ee650cb",
+          "dimensions": {
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "path": "dialogue/corner-6.png",
+          "sourcePath": "assets/dialogue/corner-6.png",
+          "sha256": "5989b3a0d02ef0a53c730757903b7fa584790abc5498847a30ece9401ed44949",
+          "bytes": 479,
+          "kind": "interface",
+          "role": "Native dialogue frame corner 6",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_textbox_topleft",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_textbox_topleft/d434c325-a81d-40f7-86b1-3bfbe7a61f3b.png"
+          },
+          "chapter": 2,
+          "gitBlob": "8b41dc66efee1a2beae3fbbab2da00559a23e325",
+          "dimensions": {
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "path": "dialogue/corner-7.png",
+          "sourcePath": "assets/dialogue/corner-7.png",
+          "sha256": "02d8e21507bf04e83a3ebb4f3491878d38edb595af3d4800bcb5908b188925ef",
+          "bytes": 480,
+          "kind": "interface",
+          "role": "Native dialogue frame corner 7",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_textbox_topleft",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_textbox_topleft/5a4171e4-fdc5-47ec-a63c-1f992c333ead.png"
+          },
+          "chapter": 2,
+          "gitBlob": "ac48b0677396e5473532e06bbcbde6d42d644fa0",
+          "dimensions": {
+            "width": 16,
+            "height": 16
+          }
+        },
+        {
+          "path": "dialogue/glyphs.json",
+          "sourcePath": "assets/dialogue/glyphs.json",
+          "sha256": "6396cc182f524d7bf1cd918e8d6c40051d8ba1eabc9ea76b286ed0175237ec1d",
+          "bytes": 2129,
+          "kind": "font",
+          "role": "Dialogue writer font and metrics",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Prepared dialogue asset from the starter production",
+            "resource": "fnt_main"
+          }
+        },
+        {
+          "path": "dialogue/grin-rest.png",
+          "sourcePath": "assets/dialogue/grin-rest.png",
+          "sha256": "214597fe2b812075e291ce1e0f689b953232eab881b04a65accce8e55d42514d",
+          "bytes": 780,
+          "kind": "portrait",
+          "role": "Susie dialogue portrait, grin rest (eyes visible)",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_face_susie_alt",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_face_susie_alt/88ebc491-2d9c-4883-b592-68f34b267d15.png"
+          },
+          "actor": "Susie",
+          "animation": "grin rest",
+          "frame": 1,
+          "chapter": 2,
+          "gitBlob": "56ca8f63a0599e6f78fdfb9f0f10fd9cf03499f7",
+          "dimensions": {
+            "width": 45,
+            "height": 51
+          }
+        },
+        {
+          "path": "dialogue/grin-talk.png",
+          "sourcePath": "assets/dialogue/grin-talk.png",
+          "sha256": "1d50ebe400e9f4a980ba8f10e2c5dbeb3c303ad52ce93457b55284d234cd81bf",
+          "bytes": 834,
+          "kind": "portrait",
+          "role": "Susie dialogue portrait, grin talk (eyes visible)",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_face_susie_alt",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_face_susie_alt/1014c975-075e-4b08-915d-aae2031daab4.png"
+          },
+          "actor": "Susie",
+          "animation": "grin talk",
+          "frame": 34,
+          "chapter": 2,
+          "gitBlob": "16c41bcb9e497d4a59c0f0cdf5b2667e4c416d6c",
+          "dimensions": {
+            "width": 45,
+            "height": 51
+          }
+        },
+        {
+          "path": "dialogue/main.png",
+          "sourcePath": "assets/dialogue/main.png",
+          "sha256": "37d59900822a2f6edd11f7029e21f5ef682112f8c07bfbd9de8e350150549be1",
+          "bytes": 1617,
+          "kind": "font",
+          "role": "Dialogue writer font and metrics",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Prepared dialogue asset from the starter production",
+            "resource": "fnt_main"
+          },
+          "dimensions": {
+            "width": 128,
+            "height": 128
+          }
+        },
+        {
+          "path": "dialogue/neutral-rest.png",
+          "sourcePath": "assets/dialogue/neutral-rest.png",
+          "sha256": "ae7ac3d168c2289b98e5805649b878a42422e89ce17aaabf33861cd7a4ddf59d",
+          "bytes": 783,
+          "kind": "portrait",
+          "role": "Susie dialogue portrait, neutral rest (eyes visible)",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_face_susie_alt",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_face_susie_alt/39adb790-db86-4cfe-86a4-1cdc81573ea7.png"
+          },
+          "actor": "Susie",
+          "animation": "neutral rest",
+          "frame": 0,
+          "chapter": 2,
+          "gitBlob": "97627a720657b9cc836035809398d6b84a86e49f",
+          "dimensions": {
+            "width": 45,
+            "height": 51
+          }
+        },
+        {
+          "path": "dialogue/neutral-talk.png",
+          "sourcePath": "assets/dialogue/neutral-talk.png",
+          "sha256": "265ee03530da97d24a75bff50e06f3750659f09a12ffb12c61ca43405b3db052",
+          "bytes": 805,
+          "kind": "portrait",
+          "role": "Susie dialogue portrait, neutral talk (eyes visible)",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_face_susie_alt",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_face_susie_alt/ab6c4a3f-4328-4a5b-adce-0773bdb08f6d.png"
+          },
+          "actor": "Susie",
+          "animation": "neutral talk",
+          "frame": 10,
+          "chapter": 2,
+          "gitBlob": "94afa39b45232f78ca738a5b5194aa518c136beb",
+          "dimensions": {
+            "width": 45,
+            "height": 51
+          }
+        },
+        {
+          "path": "dialogue/sources.json",
+          "sourcePath": "assets/dialogue/sources.json",
+          "sha256": "4da7506470911e416685108bab3689a17062cbf6a8c5b8816fbc1738065691ba",
+          "bytes": 6700,
+          "kind": "provenance",
+          "role": "Dialogue source and preparation records",
+          "game": "Studio documentation",
+          "rightsHolder": "Deltarune Maker contributors",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Studio production documentation",
+            "resource": "dialogue/sources.json"
+          }
+        },
+        {
+          "path": "dialogue/surprise-rest.png",
+          "sourcePath": "assets/dialogue/surprise-rest.png",
+          "sha256": "e694f31c1d7c28528a79aa6ce13fde7e084b11d5caae72229bfe9a252023e320",
+          "bytes": 801,
+          "kind": "portrait",
+          "role": "Susie dialogue portrait, surprise rest (eyes visible)",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_face_susie_alt",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_face_susie_alt/8dc0059f-362a-4133-a334-24bc1d8865e5.png"
+          },
+          "actor": "Susie",
+          "animation": "surprise rest",
+          "frame": 6,
+          "chapter": 2,
+          "gitBlob": "07589eab6172bf4b8e21f2a3519219bb9534bef4",
+          "dimensions": {
+            "width": 45,
+            "height": 51
+          }
+        },
+        {
+          "path": "dialogue/surprise-talk.png",
+          "sourcePath": "assets/dialogue/surprise-talk.png",
+          "sha256": "cc58cb2dc11ec60b7d1cb6160a0bc6e31c39f98dc2d3119718c1365b9c361539",
+          "bytes": 804,
+          "kind": "portrait",
+          "role": "Susie dialogue portrait, surprise talk (eyes visible)",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_face_susie_alt",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_face_susie_alt/67fee69d-70d6-40cd-b629-78fb2cd3cf03.png"
+          },
+          "actor": "Susie",
+          "animation": "surprise talk",
+          "frame": 35,
+          "chapter": 2,
+          "gitBlob": "aab1f37babefb4fd0f3b1bfa0fd2dab3adc0b081",
+          "dimensions": {
+            "width": 45,
+            "height": 51
+          }
+        },
+        {
+          "path": "recall/sources.json",
+          "sourcePath": "assets/recall/sources.json",
+          "sha256": "a15338e48d7f42302ecfbf9f26202ef3e3454f2f6778df550ae5f773551d1f9d",
+          "bytes": 1856,
+          "kind": "provenance",
+          "role": "Recall source and preparation records",
+          "game": "Studio documentation",
+          "rightsHolder": "Deltarune Maker contributors",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Studio production documentation",
+            "resource": "recall/sources.json"
+          }
+        },
+        {
+          "path": "recall/susie-laugh-0.png",
+          "sourcePath": "assets/recall/susie-laugh-0.png",
+          "sha256": "74fc1ad8ac1051bfaa3a028058cb3d6b4df0974f1bdd67c9975f63d33a780383",
+          "bytes": 1149,
+          "kind": "sprite",
+          "role": "Susie laugh",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_susier_dark_laugh",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_susier_dark_laugh/98070162-2229-4626-a3cd-cfada0fa0aa5.png"
+          },
+          "actor": "Susie",
+          "facing": "right",
+          "animation": "laugh",
+          "frame": 0,
+          "chapter": 2,
+          "gitBlob": "6ae1fc3f08a05a52bee5e6e914b08c1f5c8d2b76",
+          "dimensions": {
+            "width": 36,
+            "height": 48
+          }
+        },
+        {
+          "path": "recall/susie-laugh-1.png",
+          "sourcePath": "assets/recall/susie-laugh-1.png",
+          "sha256": "2bbe9f0539e7d4a712ddbd850334ccda242bca986eb8921b40088f6808fa1451",
+          "bytes": 1145,
+          "kind": "sprite",
+          "role": "Susie laugh",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Pinned Chapter 2 GameMaker resource",
+            "resource": "spr_susier_dark_laugh",
+            "revision": "154f9a97b8f18fa6974e917c4c4e774bde6b7eba",
+            "url": "https://raw.githubusercontent.com/TeamBlossomDevs/DeltaruneDecomp_beta/154f9a97b8f18fa6974e917c4c4e774bde6b7eba/sprites/spr_susier_dark_laugh/0570675c-0336-4cb3-88c6-f446bb0e8c86.png"
+          },
+          "actor": "Susie",
+          "facing": "right",
+          "animation": "laugh",
+          "frame": 1,
+          "chapter": 2,
+          "gitBlob": "93cb891e3f893194a447ff9c44662f21d0dcd2fb",
+          "dimensions": {
+            "width": 36,
+            "height": 48
+          }
+        },
+        {
+          "path": "world/actors.json",
+          "sourcePath": "assets/world/actors.json",
+          "sha256": "7f608ecd098ea1ce7a8256134b5cf6bc4d0ab4f34a2a10d869dc0f9d3874e979",
+          "bytes": 11746,
+          "kind": "metadata",
+          "role": "Kris and Susie light and dark directional atlas with walk, fall and portrait cels with visible eyes on Susie’s front and side poses",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Prepared Kris and Susie actor atlas. Chapter 2 Susie walk cels are indexed in world/susie-sources.json.",
+            "resource": "Kris and Susie actor atlas",
+            "url": "https://github.com/TeamBlossomDevs/DeltaruneDecomp/tree/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963"
+          }
+        },
+        {
+          "path": "world/actors.png",
+          "sourcePath": "assets/world/actors.png",
+          "sha256": "5bcac55a24d8677f594e8151c62ec31cacb45b58a3b5da146840f48d234bc614",
+          "bytes": 22589,
+          "kind": "sprite",
+          "role": "Kris and Susie light and dark directional atlas with walk, fall and portrait cels with visible eyes on Susie’s front and side poses",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Prepared Kris and Susie actor atlas. Chapter 2 Susie walk cels are indexed in world/susie-sources.json.",
+            "resource": "Kris and Susie actor atlas",
+            "url": "https://github.com/TeamBlossomDevs/DeltaruneDecomp/tree/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963"
+          },
+          "dimensions": {
+            "width": 181,
+            "height": 1185
+          }
+        },
+        {
+          "path": "world/box.png",
+          "sourcePath": "assets/world/box.png",
+          "sha256": "59dbc9d0194493a178ed67eaf251dc17bc7d41879d3d4d38f7c578e671461c3a",
+          "bytes": 40817,
+          "kind": "interface",
+          "role": "Three starter Poké Balls in the gift box",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Lower-screen selection graphic from a randomized BW screenshot; scaled to native DS image, pointing hand separated and animated independently. Only the original ball-selection screen used.",
+            "resource": "box",
+            "url": "https://i.imgur.com/q5dHh7Q.png"
+          },
+          "dimensions": {
+            "width": 256,
+            "height": 192
+          }
+        },
+        {
+          "path": "world/gift.png",
+          "sourcePath": "assets/world/gift.png",
+          "sha256": "5aa48563d603bf2d93db7dd319111e10821e2230477e1241200ff4e774f2fbe3",
+          "bytes": 659,
+          "kind": "image",
+          "role": "Starter gift prop",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "BW Nuvema starter bedroom. Other trainers removed using adjacent floor/rug tiles and original message frame retained.",
+            "resource": "gift",
+            "url": "https://www.pokeballinsider.com/assets/pokeballinsider.com/images/black-white/walkthrough/ch01_screen03.png"
+          },
+          "dimensions": {
+            "width": 26,
+            "height": 23
+          }
+        },
+        {
+          "path": "world/hallway-open.png",
+          "sourcePath": "assets/world/hallway-open.png",
+          "sha256": "cdda6003f0c7a86079e6b6f1f3d1b7313bd796bff1710b2328504d56f6927a7a",
+          "bytes": 2474,
+          "kind": "room",
+          "role": "School hallway with open closet",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Deltarune Clash Royale v9 prologue actor and room_schooldoor atlases. Original sprites; new 4:3 tracking shot.",
+            "resource": "room_schooldoor",
+            "url": "https://github.com/TeamBlossomDevs/DeltaruneDecomp/tree/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963"
+          },
+          "dimensions": {
+            "width": 620,
+            "height": 240
+          }
+        },
+        {
+          "path": "world/hallway.png",
+          "sourcePath": "assets/world/hallway.png",
+          "sha256": "b29b392a874dab752a6c1b10aa9131f98f627405e25394634c199ffe3b501e02",
+          "bytes": 2704,
+          "kind": "room",
+          "role": "School hallway with closed closet",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Deltarune Clash Royale v9 prologue actor and room_schooldoor atlases. Original sprites; new 4:3 tracking shot.",
+            "resource": "room_schooldoor",
+            "url": "https://github.com/TeamBlossomDevs/DeltaruneDecomp/tree/84eb52f0da1f3a7fcc6fed46881fa9003e0aa963"
+          },
+          "dimensions": {
+            "width": 620,
+            "height": 240
+          }
+        },
+        {
+          "path": "world/logo.png",
+          "sourcePath": "assets/world/logo.png",
+          "sha256": "627d2379d704648b76411842d9a1cf940f06f9a21cc9b92975cc7fb577db0a48",
+          "bytes": 83934,
+          "kind": "interface",
+          "role": "Pokémon Black logo for the closet door",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Prepared world asset from the starter production",
+            "resource": "logo",
+            "url": "https://pokedexgenerator.com/game-logos/black.png"
+          },
+          "dimensions": {
+            "width": 1280,
+            "height": 779
+          }
+        },
+        {
+          "path": "world/panel.png",
+          "sourcePath": "assets/world/panel.png",
+          "sha256": "5650abd5487260c3ba288f692b924e04306508e3946eb923bcb5b1472ba3660d",
+          "bytes": 299,
+          "kind": "interface",
+          "role": "Nuvema Town message frame",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "BW Nuvema starter bedroom. Other trainers removed using adjacent floor/rug tiles and original message frame retained.",
+            "resource": "panel",
+            "url": "https://www.pokeballinsider.com/assets/pokeballinsider.com/images/black-white/walkthrough/ch01_screen03.png"
+          },
+          "dimensions": {
+            "width": 256,
+            "height": 48
+          }
+        },
+        {
+          "path": "world/pointer.png",
+          "sourcePath": "assets/world/pointer.png",
+          "sha256": "da476a7e0f15b6ea1b1d031a5e98c8aadbabae9ad7e8daae63b954733015db45",
+          "bytes": 7463,
+          "kind": "interface",
+          "role": "Pointing hand for starter selection",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Lower-screen selection graphic from a randomized BW screenshot; scaled to native DS image, pointing hand separated and animated independently. Only the original ball-selection screen used.",
+            "resource": "pointer",
+            "url": "https://i.imgur.com/q5dHh7Q.png"
+          },
+          "dimensions": {
+            "width": 31,
+            "height": 31
+          }
+        },
+        {
+          "path": "world/return.gif",
+          "sourcePath": "assets/world/return.gif",
+          "sha256": "3207f671c78d45fba61b5ee8f712e5afb40731dbf52d87fd376c5f114b0b9a4a",
+          "bytes": 558693,
+          "kind": "animation",
+          "role": "Recorded Chapter 2 school closet jump and transformation",
+          "game": "DELTARUNE",
+          "rightsHolder": "Toby Fox and the DELTARUNE team",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Exact 640×480 recorded quick return, frames 0–125 passed through with no differences, all 139 frames played with source game tick count restored from GIF delays (170 ticks at 30 Hz). Only last 13 frames replace flat indigo landing background with Nuvema bedroom plus camera push. Door opens 7.86s, recorded clip 8.40–14.067s.",
+            "resource": "return",
+            "url": "https://deltarune.wiki/images/Kris_and_Susie_screenshot_entering_Dark_World.gif"
+          },
+          "dimensions": {
+            "width": 640,
+            "height": 480
+          },
+          "frameCount": 139
+        },
+        {
+          "path": "world/room.png",
+          "sourcePath": "assets/world/room.png",
+          "sha256": "1587414d253a29f9e0c947a16ef85acf01574880cf255441d2c5e592202ead2d",
+          "bytes": 17713,
+          "kind": "room",
+          "role": "Nuvema Town starter bedroom",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "BW Nuvema starter bedroom. Other trainers removed using adjacent floor/rug tiles and original message frame retained.",
+            "resource": "room",
+            "url": "https://www.pokeballinsider.com/assets/pokeballinsider.com/images/black-white/walkthrough/ch01_screen03.png"
+          },
+          "dimensions": {
+            "width": 256,
+            "height": 145
+          }
+        },
+        {
+          "path": "world/route.png",
+          "sourcePath": "assets/world/route.png",
+          "sha256": "cc07d146e5a8c8157920a32e736ef1d324e3f3fae693167a6b9280dacba36270",
+          "bytes": 100308,
+          "kind": "room",
+          "role": "Spring Route 1 trail and tall grass",
+          "game": "Pokémon Black and White",
+          "rightsHolder": "Nintendo, Creatures and GAME FREAK",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Route 1 spring footage at 25.22 seconds, cropped to DS top screen, trainer removed using surrounding grass and trail. Walk follows northbound path into tall grass.",
+            "resource": "route",
+            "url": "https://www.youtube.com/watch?v=js9D2jG3Zag&t=25s"
+          },
+          "dimensions": {
+            "width": 256,
+            "height": 192
+          }
+        },
+        {
+          "path": "world/sources.json",
+          "sourcePath": "assets/world/sources.json",
+          "sha256": "70dcd8074afabf008017e3ba4e0ac30bfc091b79bd626b2c10c2008e3bd34539",
+          "bytes": 2031,
+          "kind": "provenance",
+          "role": "World source and preparation records",
+          "game": "Studio documentation",
+          "rightsHolder": "Deltarune Maker contributors",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Studio production documentation",
+            "resource": "world/sources.json"
+          }
+        },
+        {
+          "path": "world/susie-sources.json",
+          "sourcePath": "assets/world/susie-sources.json",
+          "sha256": "99a520baf9cc9d3281a94dd5e02d49fa4c1ad90627fcf91263d85a5165fbd278",
+          "bytes": 9710,
+          "kind": "provenance",
+          "role": "Chapter 2 Susie directional walk sources, native frame order and visible eyes",
+          "game": "Studio documentation",
+          "rightsHolder": "Deltarune Maker contributors",
+          "redistributionStatus": "local-only",
+          "source": {
+            "origin": "Studio production documentation",
+            "resource": "world/susie-sources.json"
+          },
+          "actor": "Susie"
+        }
+      ]
     }
   }
 }

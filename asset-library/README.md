@@ -17,6 +17,7 @@ The [asset manifest](manifest.json) identifies the files used to build, run, and
 | `party-boo-cast` | Prepared party cels, shared movements, reaction poses, text voices and font used in the Boo Tag episode. |
 | `photo-booth` | Prepared photo cels, dialogue faces, font and voices used in the group portrait production. |
 | `elastic-kris` | Poses, props, attachment landmarks and timing maps for the Kris short. |
+| `pokemon-bw-starter` | School closet return, Kris and Susie walk cycles, Susie's portraits and laugh, Pokémon starter selection, Route 1, Berdly battle, Pokédex, fonts, music and sound effects. [Episode and rebuild instructions](../projects/pokemon-bw-starter/README.md) |
 
 ## Prepare a checkout
 
@@ -37,11 +38,21 @@ For the scarf renderer, use `--pack ralsei-scarf` and `--output projects/ralsei-
 
 ## Companion object stores
 
-This manifest matches local asset-store commit `dff5bcc`. From the studio root, a sibling checkout can supply the editor directly:
+The original studio packs are available in local asset-store commit `dff5bcc`. From the studio root, a sibling checkout can supply the editor directly.
 
 ```sh
 python3 asset-library/prepare.py --pack castle-town-maker --source ../deltarune-maker-assets --output projects/castle-town-maker/assets
 ```
+
+The starter pack is available in local asset-store commit `5ebeef3`. These commands restore the 106 files used by the episode and verify each file. Set `--source` to the `pokemon-bw-starter-v3` production directory to restore from its `assets/` folder.
+
+```sh
+python3 asset-library/prepare.py --pack pokemon-bw-starter --source ../deltarune-maker-assets --output projects/pokemon-bw-starter/assets
+python3 asset-library/prepare.py --pack pokemon-bw-starter --output projects/pokemon-bw-starter/assets --check
+python3 asset-library/prepare.py --pack pokemon-bw-starter --find "susie laugh"
+```
+
+In the restored pack, `world/actors.json` maps cels to their atlas rectangles and foot positions. `world/susie-sources.json` identifies the Chapter 2 walking frames in their original order. Each scene folder includes its own `sources.json`, and `audio/sources.json` records the DS sequence IDs.
 
 For a shared sprite shelf, choose `--pack chapter-sprites` and set `--output` to your project’s local asset directory. GameMaker sprite metadata supplies the animation frame order and origin.
 

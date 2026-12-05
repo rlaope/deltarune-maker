@@ -1,0 +1,54 @@
+{
+  "title": "Susie Chose Kris as Her Starter Pokémon",
+  "version": "v3",
+  "artifact_type": "rendered fan film",
+  "exports": [
+    {
+      "edition": "shorts",
+      "asset": "shorts.mp4",
+      "sha256": "c7130ca58981b9b58035a8d314a9e282eabc1130980589c77a8c298dbc0a98a9",
+      "bytes": 46689539,
+      "video": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "60/1",
+        "duration": "73.466667",
+        "nb_frames": "4408"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "73.466667",
+        "nb_frames": "3445"
+      }
+    },
+    {
+      "edition": "gameplay",
+      "asset": "gameplay.mp4",
+      "sha256": "044c8c6b90e867e1596929f6161344c7c92a4465ab0d8de72c7ff522bdf7f32f",
+      "bytes": 69207230,
+      "video": {
+        "codec_name": "h264",
+        "width": 1536,
+        "height": 1152,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "60/1",
+        "duration": "73.466667",
+        "nb_frames": "4408"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "73.466667",
+        "nb_frames": "3445"
+      }
+    }
+  ],
+  "verification": "Rebuilt both editions from the restored 106-file pack and matched the production MP4 hashes with the reference toolchain."
+}
