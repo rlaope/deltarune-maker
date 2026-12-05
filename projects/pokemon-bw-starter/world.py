@@ -66,6 +66,15 @@ SCHOOLSPEECH = [
     (2.13, 4.32, ("Kris. Has that", "always said Pokémon?"), "neutral"),
     (4.32, 6.25, ("Heh. Dibs on the", "tough one."), "grin"),
 ]
+# Each page uses the local clock of its scene for both picture and voice.
+ROOM_SPEECH = [
+    (15.38, 17.50, ("Kris. Whose room", "is this?"), "surprised"),
+    (24.18, 25.85, ("Any one I want,", "huh?"), "neutral"),
+    (26.80, 28.53, ("Heh. Found the", "tough one."), "grin"),
+]
+OUTRO_SPEECH = [
+    (59.30, 62.50, ("Kris. How do we", "release it?"), "neutral"),
+]
 ENTRY_START = 8.40
 SCHOOL_END = ENTRY_START + 170 / 30
 
@@ -224,6 +233,13 @@ def select(t):
     return dim(im, min(progress(t, 13.1, 13.22), 1 - progress(t, 15.39, 15.5)))
 
 
+def draw_dark_speech(im, t, pages):
+    for start, stop, rows, pose in pages:
+        if start <= t < stop:
+            dialogue.draw(im, t, start, rows, pose=pose, dark=True)
+            break
+
+
 def starter(t):
     im = room()
     if t >= 30.55:
@@ -253,33 +269,21 @@ def starter(t):
     if 0 < walk < 1 or 0 < inspect < 1 or 0 < turn < 1:
         cel = int((39 * walk + 10 * inspect + 25 * turn) / 7) % 4
     character(im, "susie", sx, sy, direction, cel, shadow=True)
-    character(
-        im, "kris", 176, 108, "left" if 15.38 <= t < 29.32 else "down", 0, shadow=True
-    )
-    if 15.38 <= t < 17.50:
-        dialogue.draw(
-            im, t, 15.38, ["Kris. Whose room", "is this?"], pose="surprised", dark=True
-        )
-    elif 19.30 <= t < 21.60:
+    facing_susie = ROOM_SPEECH and ROOM_SPEECH[0][0] <= t < 29.32
+    character(im, "kris", 176, 108, "left" if facing_susie else "down", 0, shadow=True)
+    if 19.30 <= t < 21.60:
         panel(
             im,
             t,
             19.30,
             ["A gift from Professor Juniper!", "Choose your first Pokémon."],
         )
-    elif 24.18 <= t < 25.85:
-        dialogue.draw(
-            im, t, 24.18, ["Any one I want,", "huh?"], pose="neutral", dark=True
-        )
-    elif 26.80 <= t < 28.53:
-        dialogue.draw(
-            im, t, 26.80, ["Heh. Found the", "tough one."], pose="grin", dark=True
-        )
     elif 28.60 <= t < 29.15:
         hand = art("pointer").resize((21, 21), NEAREST)
         put(im, hand, 166, 40 + 3 * ease(progress(t, 28.60, 28.83)))
     elif t >= 29.15:
         panel(im, t, 29.15, ["Susie chose", "Kris!"], 36)
+    draw_dark_speech(im, t, ROOM_SPEECH)
     if 21.48 <= t < 21.60:
         return dim(im, 1 - progress(t, 21.48, 21.60))
     if 24 <= t < 24.13:
@@ -333,10 +337,7 @@ def route(t, after=False):
 
 def outro(t):
     im = route(t, after=True)
-    if t >= 59.3:
-        dialogue.draw(
-            im, t, 59.3, ["Kris. How do we", "release it?"], pose="neutral", dark=True
-        )
+    draw_dark_speech(im, t, OUTRO_SPEECH)
     return im
 
 

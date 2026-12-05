@@ -90,13 +90,17 @@ def cry(start):
         fx("snd_txtber", start + dt, 0.23)
 
 
-def susie(start, rows, gain):
+def susie_pages(pages, offset, gain):
     # The 60 fps portrait writer and sound instances share one glyph clock.
     # Punctuation consumes its visual delay but makes no sound in scr_textsound.
-    text = " ".join(rows)
-    for letter, frame in zip(text, dialogue.schedule(text, 0)):
-        if letter not in dialogue.MUTED:
-            place("snd_txtsus", start + frame / 60, gain)
+    for start, stop, rows, _ in pages:
+        text = " ".join(rows)
+        ticks = dialogue.schedule(text, 0)
+        if not ticks or ticks[-1] / 60 >= stop - start:
+            raise ValueError(f"Susie's line at {start + offset:.2f}s needs more time")
+        for letter, frame in zip(text, ticks):
+            if letter not in dialogue.MUTED:
+                place("snd_txtsus", offset + start + frame / 60, gain)
 
 
 def footfalls():
@@ -114,19 +118,11 @@ def footfalls():
 def school():
     place("mus_birdnoise.ogg", 0, 0.45, 7.88, 0.08, 0.13, pitch=0.7)
     footfalls()
-    for start, _, body, _ in world.SCHOOLSPEECH:
-        susie(start, body, 0.43)
+    susie_pages(world.SCHOOLSPEECH, 0, 0.43)
     # Cross-correlating the original cue identifies locker 0.110s,
     # second square 0.985s, flip 4.639s and landing chime 5.045s.
     # The GIF begins 0.65s into the cue. Play the clip at native speed.
     place("closet-return.m4a", world.ENTRY_START - 0.65, 0.84, fade_out=0.08)
-
-
-ROOM_SPEECH = (
-    (15.38, ["Kris. Whose room", "is this?"]),
-    (24.18, ["Any one I want,", "huh?"]),
-    (26.80, ["Heh. Found the", "tough one."]),
-)
 
 
 def music():
@@ -139,7 +135,7 @@ def music():
     place("victory.mp3", b + 50.75, 0.88, 8.06, 0.015, 0.10)
     place("route1.mp3", b + 58.85, 0.94, 3.65, 0.12, 0.4, 2.85)
     # Briefly leave space beneath the added room dialogue.
-    for time, rows in ROOM_SPEECH:
+    for time, _, rows, _ in world.ROOM_SPEECH:
         start = time + r
         end = start + dialogue.schedule(" ".join(rows), 0)[-1] / 60
         left = round((start - 0.10) * RATE)
@@ -155,8 +151,7 @@ def music():
 def events():
     r = ROOM_SHIFT
     b = BATTLE_SHIFT
-    for time, rows in ROOM_SPEECH:
-        susie(r + time, rows, 0.53)
+    susie_pages(world.ROOM_SPEECH, r, 0.53)
     fx("MESSAGE", r + 19.3, 0.17)
     fx("OPEN1", r + 21.60, 0.18)
     fx("SELECT1", r + 22.40, 0.21)
@@ -191,7 +186,7 @@ def events():
     cry(b + 53.1)
     fx("MESSAGE", b + 56.05, 0.18)
     fx("CLOSE1", b + 58.77, 0.33)
-    susie(b + 59.3, ["Kris. How do we", "release it?"], gain=0.53)
+    susie_pages(world.OUTRO_SPEECH, b, 0.53)
 
 
 def main():
