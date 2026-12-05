@@ -3,6 +3,8 @@
 
 This is an English-language DELTARUNE fan creation studio. Keep these instructions as the canonical project policy for every agent. Read [the workflow](docs/workflow.md) and [the production lessons](docs/production-lessons.md) before producing or publishing an example. The [scene case studies and Ralsei series history](docs/scene-production-case-studies.md) record decisions from the Gerson, scarf, and Castle Town Maker edits.
 
+Use the repository's `deltarune-maker` skill by default for DELTARUNE ideas, production, revisions and template work. Read it directly when the agent loads instructions from files. Choose the project whose interaction fits the request, then apply the feedback loop when a cut needs revision. The scope of this default is DELTARUNE studio work. [Maker skill](.agents/skills/deltarune-maker/SKILL.md) · [Feedback loop](docs/workflow.md#turn-feedback-into-a-regression-check)
+
 ## Verification
 
 Choose checks for the files you actually change. For documentation, check relative links and consistency with the release catalog. For media, follow the playback, metadata, and byte comparison gates in the workflow. Report the checks performed and any unavailable verification honestly. A concept image or finished video does not establish a runnable game or editor.

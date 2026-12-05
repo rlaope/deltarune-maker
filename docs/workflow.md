@@ -4,7 +4,7 @@ Start with [AGENTS.md](../AGENTS.md), the shared creative and asset policy, the 
 
 ## Use your preferred agent
 
-Open the repository as the agent's working directory. No project-specific plugin or private skill installation is required to read these instructions.
+Open the repository as the agent's working directory. Its root instructions direct DELTARUNE tasks to the versioned Maker skill. Agents that load instructions from files can read the skill there. [Studio instructions](../AGENTS.md) · [Maker skill](../.agents/skills/deltarune-maker/SKILL.md)
 
 | Agent | How project instructions load |
 | --- | --- |
@@ -13,11 +13,20 @@ Open the repository as the agent's working directory. No project-specific plugin
 | Hermes Agent | Reads root `AGENTS.md` as project context. A local `.hermes.md`, `HERMES.md`, or `AGENTS.override.md` can take priority; check local overrides if instructions appear missing. [Official documentation](https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files). |
 | Other tools | Explicitly attach or ask the agent to read `AGENTS.md` and this workflow before starting. |
 
-A portable starting prompt:
+A portable starting prompt for a new crossover
 
-> Read AGENTS.md and docs/workflow.md. Review the existing examples. Propose a DELTARUNE crossover with an English posting title, a clear setup, escalation, and payoff, and a source plan for the original assets from both games. Identify the production tools needed before implementing it.
+> Read AGENTS.md and the deltarune-maker skill. Review the existing projects. Propose a DELTARUNE crossover with an English posting title, a clear setup, escalation and payoff, and a source plan for the original assets from both games. Identify the project whose mechanics fit the premise.
 
-Instruction loading is configuration-dependent. Confirm the agent has read the shared policy in your session. This repository does not prescribe an agent CLI, game engine, or rendering command; document the real commands and dependencies when adding a reproducible production project.
+### Use the skill from other Codex workspaces
+
+For a user-level installation, run the installer once from the root of a permanent studio checkout. It links the versioned skill into `~/.codex/skills/deltarune-maker` by default and sets the user-level instruction to select it for DELTARUNE work. The link follows updates to the checkout. [Installer](../scripts/install_maker_skill.py)
+
+```sh
+python3 scripts/install_maker_skill.py
+python3 scripts/install_maker_skill.py --check
+```
+
+The installer uses `CODEX_HOME` when set. Pass `--codex-home PATH` to select a specific Codex profile for either command. When the profile includes the game video feedback skill, its DELTARUNE route also points to the Maker workflow. The read-only `--check` verifies the installation and routing. Start a new chat to discover the installed skill.
 
 ## From premise to finished scene
 
@@ -26,7 +35,20 @@ Instruction loading is configuration-dependent. Confirm the agent has read the s
 3. **Build a readable first pass.** Establish the scene and interaction before speeding up. Give movement room, maintain camera continuity, and check collision behavior wherever the scene represents gameplay.
 4. **Review picture and sound together.** Play the entire sequence. Check character voices, sound timing, dialogue readability, camera transitions, pacing, and the payoff. Preview the social crop with platform overlays in mind.
    For a project with a `story.py` clock, record the requested lines as `SPEC`, cause-before-reaction pairs as `ORDER`, and requested silences as `SILENT`, then run `python3 scripts/preflight_short.py <workspace>` before each preview and export. It fails on a missing or reordered line, a reaction before its cause, music inside a silence, a missing sound file, and a dialogue box under the platform caption area. Fix every failure before rendering.
-5. **Approve and measure the final export.** Record its filename, SHA-256, dimensions, frame rate, duration, byte size, and audio stream details. Play the actual export through the ending with sound. Keep verification outputs with the production records. Produce shorts and regular gameplay editions when the delivery calls for both, preserving each independently. When a project specifies a single master, preserve and deliver that one approved export.
+5. **Approve and measure the final export.** Record its filename, SHA-256, dimensions, frame rate, duration, frame count, byte size and audio stream details. Play the saved file through the ending. Use muted playback and signal checks during automated review, and record separately whether someone listened. Verify each requested edition against its approved export. Keep the results with the production records.
+
+## Turn feedback into a regression check
+
+1. **Locate the failure.** Open the latest delivered cut and the original gameplay reference. Record the version, time range and action the viewer expected. For a discontinuity, step from the last frame of one shot into the first frame of the next. For a missing sound, find the corresponding visible event and locate the onset in the decoded audio.
+2. **Give the edit a testable outcome.** Describe what should be visible or audible and what the viewer already accepted. In the starter episode the failure happened when the recorded landing switched to a walking sprite. The target was the same eye pattern on both sides of that cut and throughout the front and profile walk cycles. The recorded fall itself was already approved.
+3. **Change the source and test the failure.** Fix the asset family, pose, action or cue at its source. When the defect is measurable, make the check fail on the rejected input and pass on the correction. Inspect the motion at normal speed too. Give a reviewer the relevant reference, times and candidate MP4s. Record their findings against the hashes of the actual files. After another edit, repeat the affected checks on the new files.
+4. **Decide where the lesson belongs.** Keep the feedback, before/after times, acceptance criterion, check and outcome in the episode record. Put a reusable check beside the renderer that owns the behaviour. Add the transferable principle and a link to its evidence in the production lessons. Update the Maker skill when the lesson changes *how to choose or verify a scene*. Record the asset family and frame order in the pack when they matter to a later restoration. A particular cast, cut length or cue offset belongs with the episode that established it.
+
+For a new record, use a row per correction with these fields. The starter episode provides a worked example. [Revision record](../projects/pokemon-bw-starter/README.md#revision-record) · [Production lessons](production-lessons.md)
+
+| Feedback and previous version/time | Expected result and accepted behaviour | Source change | Evidence and candidate version | Status |
+| --- | --- | --- | --- | --- |
+| What looked or sounded wrong? | What should happen at the join? | Which asset, event or line changed? | Which reference, time, check and export hash support the result? | Verified or pending, with reason |
 
 ## Publish an example
 

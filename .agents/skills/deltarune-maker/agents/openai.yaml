@@ -1,0 +1,6 @@
+interface:
+  display_name: "DELTARUNE Maker"
+  short_description: "Build fan scenes from verified studio templates"
+  default_prompt: "Use $deltarune-maker to adapt the closest verified studio template for my DELTARUNE fan scene."
+policy:
+  allow_implicit_invocation: true

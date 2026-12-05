@@ -2,7 +2,7 @@
 
 A fan studio for DELTARUNE game experiments and short films.
 
-[Showcase](#showcase) · [Production workflow](docs/workflow.md) · [Agent instructions](AGENTS.md)
+[Showcase](#showcase) · [Maker skill](.agents/skills/deltarune-maker/SKILL.md) · [Production workflow](docs/workflow.md) · [Agent instructions](AGENTS.md)
 
 ![A black desktop room editor with Castle Town, a sprite grid, and an animation timeline](docs/studio-concept.png)
 
@@ -22,7 +22,7 @@ Download the four MP4s to one folder, then run `python3 scripts/verify_showcase.
 
 ## Work on a project
 
-Open the repository root in Claude Code, Codex, or Hermes Agent. [AGENTS.md](AGENTS.md) holds the shared studio rules, and [CLAUDE.md](CLAUDE.md) imports them for Claude Code. For another tool, give it the shared instructions and the [production workflow](docs/workflow.md).
+Open the repository root in Claude Code, Codex or Hermes Agent. The studio instructions select `deltarune-maker` by default for DELTARUNE work. Choose a project below by the interaction you want to stage. When revising a film, start from its approved export and record the change against the affected shot. [Agent setup](docs/workflow.md#use-your-preferred-agent) · [Feedback loop](docs/workflow.md#turn-feedback-into-a-regression-check)
 
 | Studio project | What you can reuse |
 | --- | --- |

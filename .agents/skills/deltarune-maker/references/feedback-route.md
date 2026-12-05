@@ -1,0 +1,5 @@
+## Start DELTARUNE projects in Maker
+
+Before planning, creating or revising a DELTARUNE fan video or crossover, open the installed `$deltarune-maker` skill. Its source in the studio checkout is `.agents/skills/deltarune-maker/SKILL.md`. Look for a verified template that already stages the requested interaction. Read its README and identify the scene module, asset pack and check to reuse. If Maker sent you here with a template, continue with that selection. For a new interaction, build on the closest verified scene and the gameplay reference.
+
+For a reusable correction, follow `docs/workflow.md#turn-feedback-into-a-regression-check` in the studio. Fix the template and record the affected moment and outcome in its README. For a measurable defect, run the same check on the corrected scene and a temporary copy that reproduces the defect. Confirm the first passes and the second fails for the expected reason. Link the evidence from `docs/production-lessons.md` when the lesson applies across episodes. If it changes how to select or check a scene, update Maker and verify that the installed skill leads back to the template and its check.
