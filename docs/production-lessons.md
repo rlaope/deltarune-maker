@@ -111,3 +111,43 @@ Chapter 1 implementation references used for the port include [Susie's casting a
 - Split a long vertical cut into parts on the original's own scene changes, about a minute each. Re-encode each part for a frame-exact cut, with a short audio fade at both ends.
 - If the source ends with a results screen, keep a few seconds of it after the ending.
 - Discord attachments over 10 MB are dropped silently. Encode a review copy under that limit and keep the full-resolution master separately.
+
+## Ori movement and quiet scenes
+
+- Match the stride to distance traveled over terrain. Track a planted foot against a landmark in the final crop. Give Kris distinct takeoff, rise, descent and contact poses. A seated or compressed landing pose at the apex breaks the jump.
+- Introduce Bash with a missed crossing, recovery and a small light. Look for a held target and aim arrow in the reference, then check both launch directions. Keep the incoming spell, knot and deck visible so the reversal explains how the route opens. The hold came from a gameplay still. The spell interaction and release were staged for the crossover.
+- For a resting group, anchor hips and boots to the bank and retain the grass across the shoes. Stagger the actors’ gaze toward one passing subject. Check that the ground stays still while the water, hair and clouds move.
+- At phone width, check the height of a capital letter as well as the dialogue box. Rewrap the line if the portrait or the action needs room.
+
+## Champion Iris in Black 2
+
+### Encounter and commands
+
+- Keep the two DS screens visible. Susie climbs the center stairs and stops before Iris leaves the throne. Iris approaches head-on. Open dialogue when both are still. Time Susie’s Dark World portrait and `snd_txtsus` from the same glyph clock. Keep the Champion silhouettes, blue VS letters, starfield, flash and corresponding sound together.
+- Keep the field animated behind the battlers. On the lower screen, switch from the C-Gear to battle commands. Show four moves, types and remaining PP. Close the board on confirmation. Drive move order, misses, HP, PP, items, switches and knockouts from the same replay. Match the recalled name to the outgoing partner and the send-out to the selected replacement after Shift.
+- On the FIGHT and move boards, use `SELECT1` for cursor motion and `DECIDE2` for confirmation. Let the sound finish after the board closes. Check the three transients at 174.718, 175.238 and 175.354 seconds in the [Aspertia Gym capture](https://www.youtube.com/watch?v=q7NNzTu1jZM&t=174s). Check other menus separately. Redraws and narration need no keypress.
+- For a field-view variation, check that only the active pair fights through each handoff. Test the dialogue position against both silhouettes and the speaking trainer over the whole line. Keep the box fixed until the page closes. Use the stair and lamp bases to check takeoff, landing and recall depth.
+
+### Send-outs, attacks and registration
+
+- Match the first hand throw and later offscreen throws separately, including the spin. The six Pokémon cries start one 30 Hz tick after opening. Aggron and Lapras move the field up to 12 DS pixels, Druddigon and Haxorus up to six. Hydreigon and Archeops stay airborne. Move the actors with the floor and keep the interface fixed. Align the [landing dust](https://www.youtube.com/watch?v=g5EWf3i5P8A&t=18s) to the feet, carry its fade through the next command and check the impact sound separately from the cry.
+- The ball effect masked Flowery’s opening syllables. Start the full 2.921-second English call after that effect and hold the music down through the last word. Check the quietest syllable in the encode. Lancer and Queen use their own laughs once. Kris enters silently in this episode.
+- Match the caster’s side and the recipient’s occlusion. The Iris edit follows Lapras through 103 frames at 30 Hz from the Electivire encounter, including the push-in, wave crest, retreat and camera reset. Pair moves with uninterrupted music-free battle sound and let effects finish independently of HP changes.
+- Mirror Queen’s entire seated frame, including exhaust. Check Jarona’s blue flare and pollen through recovery. In this battle Susie casts from behind Kris for 28 ticks at 30 Hz. Release the seven-cel crescent at tick 10, leave a fading echo each tick and split into four diagonal pairs on contact. The platform chase uses its own release clock.
+- After victory, show the statue descend and the stairs extend north. Susie climbs first, then Iris leads inside the Hall. Keep the tray fixed through all five placements. The second transient belongs to the same `BOWA1` cue. Space registrations 40 frames apart at 60 fps. Inspect the bottom row, the front-facing group and the final card in both editions.
+
+## Animal Crossing exploration
+
+- Check the school walk, idle, turns and first-frame foot clearance against the same Chapter 2 atlas. Save the compressed launch pose for the leap. Check Susie’s visible eyes again in the island profiles, walk, portraits and photograph.
+- Start the requested recording at the destination. The island cut uses the New Horizons opening theme. Land on open terrain, give the party a reaction, then walk past a landmark before the first resident appears. Measure travel in character heights after subtracting camera movement.
+- Face the actual landing point of fruit or a nest. Keep the fruit at the hand through the pickup and remove it from the same pocket when gifted. Stop before a resident answers. Use each speaker’s own portrait, writer and voice. Repeat the selected catchphrase in a later exchange.
+
+## Dead Cells pursuit and portrait framing
+
+The [pursuit project](../projects/dead-cells-pursuit/README.md) records the timing and framing checks for this episode.
+
+- Keep the same doorpost and floor edge through the overhead statue interaction and side-view transition. Measure the first stride separately from room motion. Reveal the next setting at the passage and draw each follower and recharge meter once across the seam.
+- Show why the jump needs a hook. Pause the room, trails and cooldowns during ACT selection. Check the SOUL, target description and reticle on integer frames. Keep the grip until release and the deck until the last foot leaves. Check the hook drop, scarf contact, apex and landing in order.
+- Separate attack pose, projectile, contact and smoke. The first two casts allow 0.30 and 0.45 seconds after confirmation. The four late casts launch with their sound on the release frame. Check the first 80 ms of each hit against the score after retiming. For the cold open, compare frames and mixed samples with the main passage outside the fades.
+- Measure flower size from visible petals, keep the center fixed and check the blade against the closed bud. Inspect the six-tick contact hold and one continuous arc to the next platform. The added bloom and pollen were staged. Flower sound slots 421 and 397, impact slot 371 and the directional hit frames remained unavailable. Leave those layers absent. The physical hit uses `punchmed` as a crossover choice. Bank membership alone cannot identify a runtime event.
+- A fixed center crop clipped the gate reticle. Pan around the caster and target, draw dialogue in screen coordinates and check the longest ACT prompt. For this 20% zoom the visible gameplay band grew from 608 to 730 rows. Compare scene pixels against the corresponding in-game frame and verify that the master file and decoded audio stayed unchanged.

@@ -1,0 +1,14 @@
+{
+  "teaser_frames": 110,
+  "source_frame": 1527,
+  "first_shot": 0.6,
+  "school_at": 3.6666666666666665,
+  "lag_seconds": {
+    "flower puzzle Susie release": 0.3,
+    "spell release": 0.45,
+    "relay gate blast": 0.0,
+    "relay high lock blast": 0.0,
+    "chain launch": 0.0,
+    "lift spell release": 0.0
+  }
+}

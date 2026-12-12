@@ -1,0 +1,148 @@
+{
+  "cues": [
+    {
+      "role": "School • Toby Fox",
+      "time": 3.6667
+    },
+    {
+      "role": "confirm S-Action",
+      "time": 38.1167
+    },
+    {
+      "role": "spell release",
+      "time": 38.5667
+    },
+    {
+      "role": "lift spell release",
+      "time": 73.2
+    },
+    {
+      "role": "flower puzzle confirm",
+      "time": 30.2
+    },
+    {
+      "role": "flower puzzle Susie release",
+      "time": 30.5
+    },
+    {
+      "role": "relay 1 ACT open",
+      "time": 45.3
+    },
+    {
+      "role": "relay 1 ACT lock",
+      "time": 45.4
+    },
+    {
+      "role": "relay 1 ACT release",
+      "time": 45.5667
+    },
+    {
+      "role": "relay gate blast",
+      "time": 45.5667
+    },
+    {
+      "role": "relay 2 ACT open",
+      "time": 46.2333
+    },
+    {
+      "role": "relay 2 ACT lock",
+      "time": 46.3333
+    },
+    {
+      "role": "relay 2 ACT release",
+      "time": 46.5
+    },
+    {
+      "role": "relay 3 ACT open",
+      "time": 47.5667
+    },
+    {
+      "role": "relay 3 ACT lock",
+      "time": 47.6667
+    },
+    {
+      "role": "relay 3 ACT release",
+      "time": 47.8333
+    },
+    {
+      "role": "relay 4 ACT open",
+      "time": 48.9
+    },
+    {
+      "role": "relay 4 ACT lock",
+      "time": 49.0
+    },
+    {
+      "role": "relay 4 ACT release",
+      "time": 49.1667
+    },
+    {
+      "role": "relay 5 ACT open",
+      "time": 50.2333
+    },
+    {
+      "role": "relay 5 ACT lock",
+      "time": 50.3333
+    },
+    {
+      "role": "relay 5 ACT release",
+      "time": 50.5
+    },
+    {
+      "role": "relay 6 ACT open",
+      "time": 51.2333
+    },
+    {
+      "role": "relay 6 ACT lock",
+      "time": 51.3333
+    },
+    {
+      "role": "relay 6 ACT release",
+      "time": 51.5
+    },
+    {
+      "role": "relay high lock blast",
+      "time": 51.5
+    },
+    {
+      "role": "relay 7 ACT open",
+      "time": 51.9
+    },
+    {
+      "role": "relay 7 ACT lock",
+      "time": 52.0
+    },
+    {
+      "role": "relay 7 ACT release",
+      "time": 52.1667
+    },
+    {
+      "role": "relay 8 ACT open",
+      "time": 53.1667
+    },
+    {
+      "role": "relay 8 ACT lock",
+      "time": 53.2667
+    },
+    {
+      "role": "relay 8 ACT release",
+      "time": 53.4333
+    },
+    {
+      "role": "chain ACT release",
+      "time": 63.3667
+    },
+    {
+      "role": "lift ACT release",
+      "time": 73.2
+    },
+    {
+      "role": "chain launch",
+      "time": 63.3667
+    },
+    {
+      "role": "Opening chase excerpt",
+      "time": 0.0
+    }
+  ]
+}

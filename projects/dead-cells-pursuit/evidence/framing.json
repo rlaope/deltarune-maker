@@ -1,0 +1,85 @@
+{
+  "files": {
+    "general": {
+      "sha256": "2000b6f5c49bc3e75a4f89e1da919cf38320697279f6c38af3b0e6631deec6ec",
+      "pcm_sha256": "cc162241b9f78a200c8d58960be408460a00fa5e827cd7c86f9a083eb72da236",
+      "size": [
+        1280,
+        720
+      ],
+      "frames": 2760,
+      "fps": 30,
+      "seconds": 92
+    },
+    "shorts": {
+      "sha256": "10be15b1809038090cb2ff8ea029f31dae9cfa849e6bb6f1c9e6d0800eaef3ea",
+      "pcm_sha256": "cc162241b9f78a200c8d58960be408460a00fa5e827cd7c86f9a083eb72da236",
+      "size": [
+        1080,
+        1920
+      ],
+      "frames": 2760,
+      "fps": 30,
+      "seconds": 92
+    }
+  },
+  "height_gain_pct": 20.07,
+  "samples": [
+    {
+      "time": 1.2,
+      "top": 596,
+      "height": 730,
+      "estimated_source_width": 533,
+      "estimated_source_left": 14,
+      "mean_luma_error": 1.784
+    },
+    {
+      "time": 45.53,
+      "top": 596,
+      "height": 730,
+      "estimated_source_width": 533,
+      "estimated_source_left": 60,
+      "mean_luma_error": 1.877
+    },
+    {
+      "time": 47.3,
+      "top": 596,
+      "height": 730,
+      "estimated_source_width": 533,
+      "estimated_source_left": 15,
+      "mean_luma_error": 1.709
+    },
+    {
+      "time": 54.3,
+      "top": 596,
+      "height": 730,
+      "estimated_source_width": 533,
+      "estimated_source_left": 14,
+      "mean_luma_error": 1.641
+    },
+    {
+      "time": 67.7,
+      "top": 596,
+      "height": 730,
+      "estimated_source_width": 533,
+      "estimated_source_left": 9,
+      "mean_luma_error": 1.661
+    },
+    {
+      "time": 70.5,
+      "top": 596,
+      "height": 730,
+      "estimated_source_width": 533,
+      "estimated_source_left": 9,
+      "mean_luma_error": 1.553
+    },
+    {
+      "time": 80.1,
+      "top": 596,
+      "height": 730,
+      "estimated_source_width": 533,
+      "estimated_source_left": 9,
+      "mean_luma_error": 1.572
+    }
+  ]
+}

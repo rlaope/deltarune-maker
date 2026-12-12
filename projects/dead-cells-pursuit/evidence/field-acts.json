@@ -1,0 +1,15 @@
+{
+  "chain ACT open": 63.1,
+  "chain ACT lock": 63.2,
+  "chain ACT release": 63.3667,
+  "hook ACT open": 63.9667,
+  "hook ACT lock": 64.0667,
+  "hook ACT release": 64.2333,
+  "lift ACT open": 72.8667,
+  "lift ACT lock": 72.9667,
+  "lift ACT release": 73.2,
+  "chain launch": 63.3667,
+  "chain impact": 63.6667,
+  "scarf latch": 64.7,
+  "scarf off": 65.5667
+}
