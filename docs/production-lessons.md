@@ -151,3 +151,46 @@ The [pursuit project](../projects/dead-cells-pursuit/README.md) records the timi
 - Separate attack pose, projectile, contact and smoke. The first two casts allow 0.30 and 0.45 seconds after confirmation. The four late casts launch with their sound on the release frame. Check the first 80 ms of each hit against the score after retiming. For the cold open, compare frames and mixed samples with the main passage outside the fades.
 - Measure flower size from visible petals, keep the center fixed and check the blade against the closed bud. Inspect the six-tick contact hold and one continuous arc to the next platform. The added bloom and pollen were staged. Flower sound slots 421 and 397, impact slot 371 and the directional hit frames remained unavailable. Leave those layers absent. The physical hit uses `punchmed` as a crossover choice. Bank membership alone cannot identify a runtime event.
 - A fixed center crop clipped the gate reticle. Pan around the caster and target, draw dialogue in screen coordinates and check the longest ACT prompt. For this 20% zoom the visible gameplay band grew from 608 to 730 rows. Compare scene pixels against the corresponding in-game frame and verify that the master file and decoded audio stayed unchanged.
+
+
+## Side-view platformer crossovers and boss raids
+
+Lessons distilled from the 13-version *Hollow Knight × DELTARUNE* pursuit and Hornet Sentinel raid iterations (`v1`–`v13`), extending the [Dead Cells pursuit checks](../projects/dead-cells-pursuit/README.md) to full traversal-plus-boss crossovers.
+
+### Platformer sprite, chapter variant and HUD purity
+
+- Keep 100% of party rendering in Chapter 5 side-view platformer form (`cast.py`, `party_gait.py`, `party_air.py`). Never mix turn-based RPG battle sprites (`spr_krisb_*`, `spr_susieb_*`, `spr_susie_rudebuster`, `spr_ralsei_battle_*`) into a side-view platformer room or boss fight; switching from 2D platformer form into turn-based battle poses mid-fight reads as a jarring pasted asset swap.
+- Never draw the turn-based RPG `TP` tension bar (`spr_tensionbar`, `spr_tplogo`) or fake Red-SOUL TP-grazing rings in side-view platformer mode. Use only canon platformer HUD elements (party HP cards, host-game masks/HUD where applicable, and Susie's post-cast `RECHARGE` meter `spr_rechargebar`).
+- Keep bareheaded Chapter 2+ Ralsei consistent across every actor sprite, HUD head icon, and dialogue face. Reject Chapter 1 hatted sprites (`spr_ralseib_*`, `spr_headralsei`) at asset-load and QA time.
+- Never invent non-canon magic visuals or repurpose unrelated background props onto a hero (for example, attaching `spr_dw_church_statue_wings` to Ralsei read as fake wing magic). Use authentic source FX sprites (`spr_rudebuster_beam`, `spr_realisticexplosion`, host-game slash sheets) rather than procedural `ImageDraw` hit circles or vector rays.
+
+### Strict 1-to-1 ACT bijection and frame-zero release
+
+- Every Ralsei scarf grapple (`cast.hook`) requires its own explicit `R-Action` `ACT` selection window, and every Susie platform Rude Buster (`cast.platform_bolt`) requires its own explicit `S-Action` `ACT` selection window (`count(R-Actions) == count(hooks)` and `count(S-Actions) == count(bolts)`, zero un-ACTED hooks or bolts across both traversal and boss phases).
+- During each `ACT` window, freeze world simulation time, apply the 5-tick `-30%` background dim (`alpha=77`), highlight one active party member at a time (`Kris` for `0..0.10 s` on prompt open, then the selected caster from `0.10 s` onward), and draw the reticle, dotted aim trail, SOUL cursor, and native bitmap prompt in screen space.
+- Launch the scarf grapple or Rude Buster bolt on **Frame 0** (`<= 0.02 s` lag) when world time unfreezes. Any post-confirm pause before takeoff reads as input lag.
+- Combine `S-Action` obstacle/projectile clears with `R-Action` mid-air scarf swings into overlapping midpoint jump-map chains so traversal showcases cooperative mechanics rather than plain running.
+
+### Locomotion speed, Newtonian C0 continuity and zero frozen lunge poses
+
+- Never hold a mid-swing lunge frame (`cast.cell("kris_slash", 1)` / `slash_ready`) or `spr_plat_susie_spellready` (`plat_ready`) as a waiting or running pose. Stationary actors must animate upright `kris_idle`, `susie_idle`, or `ralsei_idle`.
+- Bound one-shot melee overrides (`run_slash`, `run_axe`, `air_slash`, `air_axe`) to a single `0.34–0.46 s` swing that immediately returns to the 6-cel stride-locked `party_gait` run cycle or animated upright idle, and keep hitstop `freeze_f = 0` during running combat so locomotion never freezes mid-stride.
+- Keep grounded chase and jump-map run speeds consistent within `[245, 365] px/s` without sluggish drops or sudden speed spikes. Integrate running foot phase over world distance traveled (`party_gait`) so planted boots never skate on a scrolling floor, and never draw standing-pose afterimage trails behind jumping characters.
+- Drive every actor from one unbroken `C^0` world-space trajectory under a single Newtonian gravity constant (`GRAVITY = 1.25 * NATIVE_SCALE * 30**2`) with distinct `rise -> fall -> 2-cel braced land (+ dust)` phases. Scan every rendered frame outside declared room cuts to reject missing-actor gaps, 1-frame teleports (`|Δp|` above max velocity), mid-screen pop-ins, and full-screen invert/white flashes.
+
+### Uniform native-atlas pixel scale across multi-pose bosses
+
+- Multi-sheet sprites extracted from one source game atlas (such as Hornet Sentinel's 24 animation sheets or the Knight's pose sheets) have variable cropped bounding-box heights per action (`213 px` upright `idle`, `130–138 px` crouched horizontal `gdash` or `throw`, and `322 px` wide whip-arc `counter_atk`). Resizing every cropped sheet to a fixed `scale_h` blows crouched lunges up to `1.64×` giant size and shrinks wide weapon arcs to `0.66×`.
+- Compute **one** uniform pixel ratio from the character's upright standing sheet (`ratio = target_idle_h / native_idle_h`) and scale every animation sheet's native `width` and `height` by that exact constant `ratio`. Do not apply rubber squash-and-stretch multipliers to the sprite body, and assert uniform `(out_w / raw_w, out_h / raw_h)` across all loaded cels in QA.
+
+### Cause-and-effect pacing, voicefont timing and multi-tier pincer boss staging
+
+- Orient party members toward the host character immediately on landing (`!` alert followed right away by recognition dialogue, never facing backward). Show authentic starter-hazard contact (`15` damage popup + HP strip drop + knockback) instead of comical U-turn fleeing, and start the pursuit theme (`From Now On`) strictly **after** that trigger hit (`t_bgm > t_hit`).
+- Keep jump-map rooms dense with interactive enemies, breakable gates, pogo hazards, and `ACT` hooks (`<= 2.7 s` maximum action gap), and stage a brief boss-arrival recognition and team-up dialogue beat before boss combat begins.
+- Stage four-hero vs. boss fights in a wide (`>= 900 px`), scrolling, multi-elevation arena (ground floor, mid/high ledges, and ceiling `R-Action` grapple rings) rather than crowding everyone around the boss on flat ground. Maintain wide horizontal spread (`>= 330 px` mean span), two-sided pincer flanking (`>= 60%` of combat frames with heroes on both sides of the boss), dynamic facing toward the boss (`0` wrong-facing frames), and zero passive body overlaps.
+- Keep `dialogue.lip_ticks` (16-tick cadence) strictly for portrait mouth toggling. Drive `snd_txtsus`, `snd_txtral` and other `scr_textsound` voices from `dialogue.schedule(wrapped_text)` (two 60 Hz ticks per non-muted glyph, `+1` space, `+4` comma, `+6` terminal punctuation) with native bitmap fonts (`fnt_mainbig`, `fnt_main`, `spr_numbersfont*`), never Pillow's fallback font.
+
+## Multi-room pixel dance choreography
+
+- Keep one continuous beat accumulator (`beat = (frame / fps - first_downbeat) * BPM / 60`, accumulating across tempo changes) across every room cut rather than restarting or rounding beat frame counts per room.
+- Match planted foot, knee bend, kick extension, and recovery across the lead dancer, party members, and active dancing guests on the same beat while letting hair and cloth lag naturally. Inspect maximum left/right extensions and the frames immediately before, on, and after each room cut in the encoded video.
