@@ -205,7 +205,19 @@ def check(data: dict):
     require(purity["hitstop_freezes"] == 0 and purity["procedural_vfx_primitives"] == 0 and purity["solid_vfx_cores_verified"] is True,
             "Platformer sprite/VFX purity gate failed")
 
-    # 6. Dual 60fps Master Exports
+    # 6. Canon Projectile Orientations, Velocity-Aligned Trails & Content-Digest Contour Cache Safety
+    proj = qa.get("projectile_orientations_and_canon_trajectories", {})
+    for proj_key in (
+        "shade_cloak_left_right_orientation_verified",
+        "void_shade_soul_head_first_and_solid_core_verified",
+        "crystal_hunter_nose_first_dart_verified",
+        "husk_miner_genuine_pickaxe_forward_arc_verified",
+        "rude_buster_left_right_symmetry_and_detonation_verified",
+        "mantis_lords_wind_cones_and_full_return_boomerangs_verified",
+    ):
+        require(proj.get(proj_key) is True, f"Projectile orientation / canon trajectory check failed: {proj_key}")
+
+    # 7. Dual 60fps Master Exports
     for key, res in (("encoded_general", "1280x720"), ("encoded_shorts", "1080x1920")):
         enc = qa[key]
         require(enc["resolution"] == res and enc["fps"] == "60/1" and enc["nb_frames"] == 5400,

@@ -67694,8 +67694,8 @@
         {
           "path": "hk_ep2/_island_bboxes.json",
           "sourcePath": "assets/hk_ep2/_island_bboxes.json",
-          "sha256": "a04ad445bf9e851710a6f664187e0520c2a958c807d7d614ca8d358aa692f449",
-          "bytes": 9773,
+          "sha256": "e352c7cb4d32ea0552e7f33e5ed5a2ae36b71e6d0c935ad98482bcfa6749b0b4",
+          "bytes": 7740,
           "kind": "provenance",
           "role": "Asset provenance, atlas bounding boxes or sprite sheet metadata",
           "game": "Studio documentation",

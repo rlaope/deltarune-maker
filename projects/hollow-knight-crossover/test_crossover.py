@@ -11,8 +11,23 @@ class CrossoverRegressionTests(unittest.TestCase):
     def setUp(self):
         self.data = copy.deepcopy(load_fixture())
 
-    def test_approved_v8_cut_passes(self):
+    def test_approved_cut_passes(self):
         check(self.data)
+
+    def test_rejects_inverted_projectile_orientation_or_noncanon_throw(self):
+        for proj_key in (
+            "shade_cloak_left_right_orientation_verified",
+            "void_shade_soul_head_first_and_solid_core_verified",
+            "crystal_hunter_nose_first_dart_verified",
+            "husk_miner_genuine_pickaxe_forward_arc_verified",
+            "rude_buster_left_right_symmetry_and_detonation_verified",
+            "mantis_lords_wind_cones_and_full_return_boomerangs_verified",
+        ):
+            with self.subTest(proj_key=proj_key):
+                mutated = copy.deepcopy(self.data)
+                mutated["episode2"]["qa_report"]["projectile_orientations_and_canon_trajectories"][proj_key] = False
+                with self.assertRaisesRegex(ValueError, proj_key):
+                    check(mutated)
 
     def test_rejects_fourth_wall_act_or_bosses_dialogue(self):
         for bad_line, word in (

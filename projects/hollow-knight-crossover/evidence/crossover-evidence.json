@@ -10,9 +10,9 @@
   },
   "episode2": {
     "title": "DELTARUNE × Hollow Knight Ep. 2 — Deep Shafts, Gray Focus, and the Mantis Lords",
-    "approved_version": "v8",
-    "general_sha256": "c45da5d5b7baa871ed1b2c1441efaaf8fc0f619183964bdca2477922d26e13a5",
-    "shorts_sha256": "d145e67630134e6e9b7dbcaf5deb64c731502ed04f1493b55b763700d82c2786",
+    "approved_version": "v9",
+    "general_sha256": "c14b51213bfd527b090006298bcc85f7490a575f35587c38f3c7efe59d9cfc27",
+    "shorts_sha256": "ba152325c5c960dbc4c19daf02a57a1dcd1c167fab1d1b7f52d511af70c0d72f",
     "decoded_48khz_pcm_sha256": "a93bdd9044507f88ea70933d5a074e38bce05b3e7c728b6e5e0c5a7590cbbde3",
     "general_bytes": 58183406,
     "shorts_bytes": 56760792,
@@ -190,7 +190,7 @@
       "susie_spike_hit_s": 6.36,
       "pinch_k_action_rescue_s": 26.74,
       "sisters_of_battle_start_s": 77.96,
-      "cue_count": 914,
+      "cue_count": 916,
       "distinct_assets": [
         "Fungoon_antic_02.ogg",
         "GG_mantis_lord_3_stand.ogg",
@@ -312,7 +312,15 @@
     },
     "qa_report": {
       "title": "DELTARUNE × Hollow Knight Ep. 2 — Deep Shafts, Gray Focus, and the Mantis Lords",
-      "version": "v8",
+      "version": "v9",
+      "projectile_orientations_and_canon_trajectories": {
+        "shade_cloak_left_right_orientation_verified": true,
+        "void_shade_soul_head_first_and_solid_core_verified": true,
+        "crystal_hunter_nose_first_dart_verified": true,
+        "husk_miner_genuine_pickaxe_forward_arc_verified": true,
+        "rude_buster_left_right_symmetry_and_detonation_verified": true,
+        "mantis_lords_wind_cones_and_full_return_boomerangs_verified": true
+      },
       "cold_open_teaser_mutual_gaze_and_canon_boss_voices": {
         "cold_open_teaser_s": 3.05,
         "teaser_fade_in_mean_rgb": 0.0,
@@ -340,7 +348,7 @@
         "banned_criticalswing_cues": 0,
         "kris_ch5_slash_punchmed_pairs": 18,
         "kris_ch5_spin_punchmed_pairs": 8,
-        "kris_ch5_fast_parries": 6
+        "kris_ch5_fast_parries": 7
       },
       "ep1_continuation_and_2d_metroidvania": {
         "ep1_bench_grounded_start": true,
@@ -428,7 +436,7 @@
       },
       "encoded_general": {
         "file": "general.mp4",
-        "size_mb": 55.49,
+        "size_mb": 55.47,
         "resolution": "1280x720",
         "fps": "60/1",
         "nb_frames": 5400,
@@ -438,7 +446,7 @@
       },
       "encoded_shorts": {
         "file": "shorts.mp4",
-        "size_mb": 54.13,
+        "size_mb": 54.12,
         "resolution": "1080x1920",
         "fps": "60/1",
         "nb_frames": 5400,
