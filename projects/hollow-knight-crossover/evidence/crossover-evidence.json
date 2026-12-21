@@ -1,0 +1,451 @@
+{
+  "series": "DELTARUNE × Hollow Knight",
+  "episode1": {
+    "title": "DELTARUNE × Hollow Knight — Hornet Sentinel Pursuit",
+    "approved_version": "v13",
+    "general_sha256": "bed748c8e554025a4a7618cb5b5f743270c3cf2a2304a637e87c3065879c93ac",
+    "shorts_sha256": "cebb0b3af416e795014fb6aa1b63af64ac4c52028de76487e1f16097fe8e428e",
+    "general_bytes": 60798861,
+    "shorts_bytes": 67823585
+  },
+  "episode2": {
+    "title": "DELTARUNE × Hollow Knight Ep. 2 — Deep Shafts, Gray Focus, and the Mantis Lords",
+    "approved_version": "v8",
+    "general_sha256": "c45da5d5b7baa871ed1b2c1441efaaf8fc0f619183964bdca2477922d26e13a5",
+    "shorts_sha256": "d145e67630134e6e9b7dbcaf5deb64c731502ed04f1493b55b763700d82c2786",
+    "decoded_48khz_pcm_sha256": "a93bdd9044507f88ea70933d5a074e38bce05b3e7c728b6e5e0c5a7590cbbde3",
+    "general_bytes": 58183406,
+    "shorts_bytes": 56760792,
+    "act_windows": [
+      {
+        "start": 9.85,
+        "end": 10.55,
+        "actor": "ralsei",
+        "target": "Vine Ring",
+        "description": "* Swing across with my scarf!"
+      },
+      {
+        "start": 14.95,
+        "end": 15.67,
+        "actor": "susie",
+        "target": "Crystal Block",
+        "description": "* Outta my way, crystal rocks!"
+      },
+      {
+        "start": 19.47,
+        "end": 20.11,
+        "actor": "ralsei",
+        "target": "Canopy Ring",
+        "description": "* Up into the crystal chamber!"
+      },
+      {
+        "start": 25.7,
+        "end": 26.74,
+        "actor": "knight",
+        "target": "Ambush Hunters",
+        "description": "* Focus SOUL - Shade Soul rescue!"
+      },
+      {
+        "start": 35.75,
+        "end": 36.45,
+        "actor": "knight",
+        "target": "Quake Floor",
+        "description": "* Desolate Dive - smash straight down!"
+      },
+      {
+        "start": 40.65,
+        "end": 41.31,
+        "actor": "knight",
+        "target": "Shaft Lever",
+        "description": "* Mantis Claw - wall-kick the brake!"
+      },
+      {
+        "start": 46.91,
+        "end": 47.61,
+        "actor": "knight",
+        "target": "Void Gate",
+        "description": "* Shade Cloak - dash flat through Void!"
+      },
+      {
+        "start": 49.41,
+        "end": 50.05,
+        "actor": "susie",
+        "target": "Crystal Wall",
+        "description": "* Blast that left crystal barrier!"
+      },
+      {
+        "start": 50.85,
+        "end": 51.47,
+        "actor": "ralsei",
+        "target": "Mine Hook",
+        "description": "* Swing left over the chasm!"
+      },
+      {
+        "start": 56.97,
+        "end": 57.67,
+        "actor": "knight",
+        "target": "Spore Switch",
+        "description": "* Crystal Heart - zip flat across acid!"
+      },
+      {
+        "start": 64.07,
+        "end": 64.75,
+        "actor": "susie",
+        "target": "Gruz Mother",
+        "description": "* Rude Buster - clear the bridge!"
+      },
+      {
+        "start": 68.95,
+        "end": 69.57,
+        "actor": "ralsei",
+        "target": "Sanctuary Ring",
+        "description": "* Vault past the Mantis guards!"
+      },
+      {
+        "start": 74.77,
+        "end": 75.45,
+        "actor": "knight",
+        "target": "Throne Seal",
+        "description": "* Desolate Dive - break into the hall!"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "d01_help",
+        "start": 3.36,
+        "end": 6.32,
+        "speaker": "susie",
+        "pose": "grin",
+        "text": "Anyway, looks like this guy's helpin' us out!"
+      },
+      {
+        "id": "d02_guide",
+        "start": 6.8,
+        "end": 9.6,
+        "speaker": "ralsei",
+        "pose": "ralsei-polite",
+        "text": "He knows a way out of here! Stay close, Kris!"
+      },
+      {
+        "id": "d03_pinch",
+        "start": 22.52,
+        "end": 25.36,
+        "speaker": "susie",
+        "pose": "surprise",
+        "text": "Dammit - they boxed us in! I can't reach 'em!"
+      },
+      {
+        "id": "d04_shock",
+        "start": 27.14,
+        "end": 30.04,
+        "speaker": "susie",
+        "pose": "surprise",
+        "text": "Whoa, you moved right with Kris! Nice save!"
+      },
+      {
+        "id": "d05_team",
+        "start": 30.36,
+        "end": 33.24,
+        "speaker": "ralsei",
+        "pose": "ralsei-polite",
+        "text": "He felt Kris's light! We're a real team now!"
+      },
+      {
+        "id": "d06_detour",
+        "start": 42.82,
+        "end": 45.66,
+        "speaker": "susie",
+        "pose": "grin",
+        "text": "East tunnel's caved in! Left down the mine!"
+      },
+      {
+        "id": "d07_shroom",
+        "start": 59.06,
+        "end": 61.9,
+        "speaker": "ralsei",
+        "pose": "ralsei-polite",
+        "text": "Giant bouncy mushrooms! There's a ruin ahead!"
+      },
+      {
+        "id": "d08_lords",
+        "start": 75.82,
+        "end": 78.72,
+        "speaker": "ralsei",
+        "pose": "ralsei-polite",
+        "text": "Three stone thrones - they're waking up!"
+      },
+      {
+        "id": "d09_clash",
+        "start": 83.44,
+        "end": 86.32,
+        "speaker": "susie",
+        "pose": "grin",
+        "text": "Three blades blockin' our way?! Bring it ON!"
+      }
+    ],
+    "audio_summary": {
+      "cold_open_teaser_end_s": 3.05,
+      "main_bgm_track": "from-now-on.mp3",
+      "from_now_on_start_s": 6.78,
+      "susie_spike_hit_s": 6.36,
+      "pinch_k_action_rescue_s": 26.74,
+      "sisters_of_battle_start_s": 77.96,
+      "cue_count": 914,
+      "distinct_assets": [
+        "Fungoon_antic_02.ogg",
+        "GG_mantis_lord_3_stand.ogg",
+        "Mantis_Lord_death_01.ogg",
+        "Mantis_Lord_death_02.ogg",
+        "Mantis_Lord_death_03.ogg",
+        "Mantis_Lords_Door_close.ogg",
+        "Miner_01.ogg",
+        "Moss_Knight_attack_01.ogg",
+        "Moss_Knight_death_01.ogg",
+        "bench_rest.wav",
+        "big_fly_charge_loop.ogg",
+        "big_fly_snore_startle.ogg",
+        "big_fly_stomache_problems_final_and_explode.ogg",
+        "crystal_break_1.ogg",
+        "crystal_flyer_shoot.ogg",
+        "enemy_damage.ogg",
+        "fungus_mushroom_hit.ogg",
+        "geo_hit_ground_1.ogg",
+        "geo_rock_hit_1.ogg",
+        "geo_small_collect_1.ogg",
+        "grass_cut_1.ogg",
+        "hero_jump.wav",
+        "hero_land_hard.wav",
+        "hero_land_soft.wav",
+        "hero_mantis_claw.ogg",
+        "hero_parry.wav",
+        "hero_quake_spell_dash.ogg",
+        "hero_quake_spell_impact.ogg",
+        "hero_quake_spell_prepare.ogg",
+        "hero_shade_dash_1.ogg",
+        "hero_shade_dash_2.ogg",
+        "hero_super_dash_burst.ogg",
+        "hero_super_dash_charge.ogg",
+        "hero_unsheath.ogg",
+        "hollow_shade_fireball.ogg",
+        "mantis_flyer_child_awake.ogg",
+        "mantis_flyer_child_charge.ogg",
+        "mantis_lord_down_slash.ogg",
+        "mantis_lord_down_slash_impact.ogg",
+        "mantis_lord_horizontal_dash.ogg",
+        "mantis_lord_jump_off_cage.ogg",
+        "mantis_lord_jump_off_ground.ogg",
+        "mantis_lord_land_cage.ogg",
+        "mantis_lord_land_on_ground.ogg",
+        "mantis_lord_misc_jump_1.ogg",
+        "mantis_lord_whoosh_to_above.ogg",
+        "mantis_lords_gate_close.ogg",
+        "mantis_sword.ogg",
+        "mines_crystal_expand.ogg",
+        "misc_rumble_impact.ogg",
+        "moss_charger_emerge.ogg",
+        "nail_hit.wav",
+        "nail_slash.wav",
+        "ruin_shield_sentry_sword_2.ogg",
+        "snd_bounceflower.wav",
+        "snd_bounceflower_quick.wav",
+        "snd_break2.wav",
+        "snd_chain_wave.wav",
+        "snd_explosion.wav",
+        "snd_grab.wav",
+        "snd_heavyswing.wav",
+        "snd_hurt1.wav",
+        "snd_impact.wav",
+        "snd_metal_hit_strong.wav",
+        "snd_metalhit.wav",
+        "snd_parry_fast_nodelay.wav",
+        "snd_plat_act_move.wav",
+        "snd_plat_act_select.wav",
+        "snd_punchmed.wav",
+        "snd_rudebuster_hit.wav",
+        "snd_rudebuster_swing.wav",
+        "snd_smallswing.wav",
+        "snd_sparkle_gem.wav",
+        "snd_sparkle_glock.wav",
+        "snd_spearrise.wav",
+        "snd_step1.wav",
+        "snd_step2.wav",
+        "snd_txtral.wav",
+        "snd_txtsus.wav",
+        "snd_ultraswing.wav",
+        "snd_wing.wav",
+        "spitter_spit.ogg",
+        "switch_gate_gate.ogg",
+        "switch_gate_switch.ogg",
+        "sword_hit_reject.ogg",
+        "zombie_miner_throw.ogg"
+      ],
+      "kris_slash_leads_s": [
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12
+      ],
+      "kris_spin_leads_s": [
+        0.18,
+        0.18,
+        0.18,
+        0.18,
+        0.18,
+        0.18,
+        0.18,
+        0.18
+      ]
+    },
+    "qa_report": {
+      "title": "DELTARUNE × Hollow Knight Ep. 2 — Deep Shafts, Gray Focus, and the Mantis Lords",
+      "version": "v8",
+      "cold_open_teaser_mutual_gaze_and_canon_boss_voices": {
+        "cold_open_teaser_s": 3.05,
+        "teaser_fade_in_mean_rgb": 0.0,
+        "teaser_fade_out_mean_rgb": 0.118,
+        "opening_briar_geo_clear_and_running_d01_verified": true,
+        "post_pinch_mutual_gaze_duration_s": 2.15,
+        "banned_hornet_or_false_knight_cues": 0,
+        "canon_team_cherry_oggs_verified": 20
+      },
+      "nonstop_pacing_and_kris_combat_audio": {
+        "stationary_idle_ratios_outside_gaze": {
+          "kris": 0.1678,
+          "susie": 0.1777,
+          "ralsei": 0.1843,
+          "knight": 0.194
+        },
+        "max_single_idle_wait_outside_gaze_s": {
+          "kris": 1.1,
+          "susie": 1.017,
+          "ralsei": 1.117,
+          "knight": 0.933
+        },
+        "mantis_boss_avg_party_spread_px": 602.8,
+        "mantis_boss_two_sided_pincer_ratio": 0.981,
+        "banned_criticalswing_cues": 0,
+        "kris_ch5_slash_punchmed_pairs": 18,
+        "kris_ch5_spin_punchmed_pairs": 8,
+        "kris_ch5_fast_parries": 6
+      },
+      "ep1_continuation_and_2d_metroidvania": {
+        "ep1_bench_grounded_start": true,
+        "vertical_descent_px": 1768.9,
+        "leftward_backtrack_px": 1993.0,
+        "authentic_hk_modes_verified": [
+          "ground",
+          "hk_ballistic",
+          "hk_dash",
+          "hk_dive",
+          "hk_wall_slide",
+          "lift"
+        ]
+      },
+      "authentic_hk_physics_and_map_integrity": {
+        "asymmetric_gravity_ratio": 1.444,
+        "horizontal_zero_g_dashes_verified": true,
+        "vertical_desolate_dives_verified": true,
+        "max_1frame_backdrop_rgb_delta": 2.085,
+        "crossover_contour_enabled": true
+      },
+      "enemy_authenticity_and_zero_pop_in": {
+        "cleaned_bestiary_species": 22,
+        "onscreen_enemy_pop_ins": 0,
+        "melee_hits_verified": 50,
+        "max_melee_contact_dx_px": 33.75,
+        "glimback_overhead_vault_clearance_px": 44.7,
+        "uninfected_mantis_sparks_verified": true
+      },
+      "zero_overlap_and_story_dialogue": {
+        "knight_kris_overlap_frames": 0,
+        "knight_susie_overlap_frames": 0,
+        "knight_ralsei_overlap_frames": 0,
+        "story_dialogue_lines": 9,
+        "fourth_wall_meta_terms_found": 0,
+        "min_dialogue_duration_s": 2.8,
+        "min_post_typing_reading_hold_s": 1.35,
+        "dialogue_act_overlap_s": 0.0,
+        "impact_beats": 63
+      },
+      "hk_motion_smoothness": {
+        "knight_max_head_dx_jitter_px": 0.0,
+        "knight_steady_run_dy_span_px": 1.98,
+        "gruz_unidirectional_verified": true,
+        "mantis_warrior_uniform_scale_verified": true,
+        "subpixel_hk_compositor_enabled": true
+      },
+      "uniform_scales": {
+        "mantis_lords": {
+          "locked_ratio": 0.263393,
+          "poses_checked": 5,
+          "max_px_err": 0
+        },
+        "gruz_mother": {
+          "locked_ratio": 0.390909,
+          "max_px_err": 0
+        },
+        "knight": {
+          "locked_ratio": 0.5,
+          "states_checked": 11,
+          "max_px_err": 0
+        }
+      },
+      "platformer_purity_and_vfx": {
+        "checked_files": 8,
+        "hitstop_freezes": 0,
+        "procedural_vfx_primitives": 0,
+        "solid_vfx_cores_verified": true
+      },
+      "act_bijection_and_pinch_k_action": {
+        "act_windows": 13,
+        "pinch_first_order_verified": true,
+        "first_k_action_hold_s": 1.04,
+        "min_act_hold_s": 0.62,
+        "k_actions_gray": 6,
+        "s_actions_pink": 3,
+        "r_actions_green": 4,
+        "unacted_hooks": 0,
+        "unacted_bolts": 0,
+        "max_launch_lag_s": 0.0,
+        "main_bgm_track": "from-now-on.mp3",
+        "t_hit_s": 6.36,
+        "t_from_now_on_s": 6.78,
+        "verified_2tick_voice_blips": 308
+      },
+      "encoded_general": {
+        "file": "general.mp4",
+        "size_mb": 55.49,
+        "resolution": "1280x720",
+        "fps": "60/1",
+        "nb_frames": 5400,
+        "duration_s": 90.0,
+        "integrated_lufs": -16.5,
+        "true_peak_dbfs": -2.4
+      },
+      "encoded_shorts": {
+        "file": "shorts.mp4",
+        "size_mb": 54.13,
+        "resolution": "1080x1920",
+        "fps": "60/1",
+        "nb_frames": 5400,
+        "duration_s": 90.0,
+        "integrated_lufs": -16.5,
+        "true_peak_dbfs": -2.4
+      }
+    }
+  }
+}

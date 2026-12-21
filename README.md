@@ -26,6 +26,7 @@ Open the repository root in Claude Code, Codex or Hermes Agent. The studio instr
 
 | Studio project | What you can reuse |
 | --- | --- |
+| [Hollow Knight 2D Metroidvania & Co-Op ACT](projects/hollow-knight-crossover/) | Stage a two-episode side-view platformer and 2D Metroidvania descent with a 3-second Cold-Open `K-Action` hook, Pinch-First Silver-Gray partner `ACT`, `2.15 s` mutual-gaze reaction beat, `From Now On` pursuit score, canon boss `.ogg` voices, and diegetic storytelling checks. |
 | [Dead Cells pursuit](projects/dead-cells-pursuit/) | Check hook and spell timing, a cold open and a portrait camera change against approved measurements. |
 | [Susie Chose Kris as Her Starter Pokémon](projects/pokemon-bw-starter/) | Reuse the school closet entrance, synchronized portrait dialogue, starter recall and DS battle in a two-edition film renderer. |
 | [Castle Town Maker](projects/castle-town-maker/) | Place Ralsei and Susie on the tile grid, edit dialogue, play as Kris, and trigger Susie's battle. Includes the recorded input sequence and export tools. |

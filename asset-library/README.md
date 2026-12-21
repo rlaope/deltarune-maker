@@ -18,6 +18,7 @@ The [asset manifest](manifest.json) identifies the files used to build, run, and
 | `photo-booth` | Prepared photo cels, dialogue faces, font and voices used in the group portrait production. |
 | `elastic-kris` | Poses, props, attachment landmarks and timing maps for the Kris short. |
 | `pokemon-bw-starter` | School closet return, Kris and Susie walk cycles, Susie's portraits and laugh, Pokémon starter selection, Route 1, Berdly battle, Pokédex, fonts, music and sound effects. [Episode and rebuild instructions](../projects/pokemon-bw-starter/README.md) |
+| `hollow-knight-crossover` | Chapter 5 platformer party cels (bareheaded Ch.2+ Ralsei, Kris, Susie), `obj_plat_targethelper` co-op `ACT` reticles and SFX, *From Now On* pursuit music, Knight cels (`wall_cling`/`wall_jump`), native Hollow Knight VFX atlases, 22-species Hallownest Bestiary sheet, and 56 scene-matched Team Cherry `.ogg` boss, spell and biome audio clips (*Mantis Lords*, *Gruz Mother*, *Shade Soul*, *Desolate Dive*, *Crystal Heart*, *Shade Cloak*, *Geo*). [Series and verification kit](../projects/hollow-knight-crossover/README.md) |
 
 ## Prepare a checkout
 
@@ -53,6 +54,18 @@ python3 asset-library/prepare.py --pack pokemon-bw-starter --find "susie laugh"
 ```
 
 In the restored pack, `world/actors.json` maps cels to their atlas rectangles and foot positions. `world/susie-sources.json` identifies the Chapter 2 walking frames in their original order. Each scene folder includes its own `sources.json`, and `audio/sources.json` records the DS sequence IDs.
+
+For the two-episode *Hollow Knight* crossover pack, set `--source` to the Episode 2 production workspace (or a local object store) to restore or verify all runtime-checked DELTARUNE Chapter 4/5 and Team Cherry assets:
+
+```sh
+python3 asset-library/prepare.py --pack hollow-knight-crossover --find "mantis lord"
+python3 asset-library/prepare.py --pack hollow-knight-crossover --find "from-now-on"
+python3 asset-library/prepare.py --pack hollow-knight-crossover \
+  --source /path/to/hollow-knight-ep2-v1 \
+  --output /tmp/hk-crossover-assets
+python3 asset-library/prepare.py --pack hollow-knight-crossover \
+  --output /tmp/hk-crossover-assets --check
+```
 
 For a shared sprite shelf, choose `--pack chapter-sprites` and set `--output` to your project’s local asset directory. GameMaker sprite metadata supplies the animation frame order and origin.
 
